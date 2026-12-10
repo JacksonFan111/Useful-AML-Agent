@@ -1,0 +1,153 @@
+{
+  "budget": {
+    "max_documents": 4,
+    "max_bytes": 16000,
+    "max_document_bytes": 8000
+  },
+  "sources": [
+    {
+      "id": "aml-policy",
+      "domain": "aml",
+      "path": "documents/aml-policy.txt",
+      "kind": "policy",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 0,
+      "authority": 1,
+      "cadence_seconds": 86400,
+      "effective_from": "2025-01-01"
+    },
+    {
+      "id": "aml-glossary",
+      "domain": "aml",
+      "path": "documents/aml-glossary.txt",
+      "kind": "glossary",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 1,
+      "authority": 2,
+      "cadence_seconds": 604800,
+      "effective_from": "2025-01-01"
+    },
+    {
+      "id": "insurance-policy",
+      "domain": "insurance",
+      "path": "documents/insurance-policy.txt",
+      "kind": "policy",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 0,
+      "authority": 1,
+      "cadence_seconds": 86400,
+      "effective_from": "2025-01-01"
+    },
+    {
+      "id": "insurance-glossary",
+      "domain": "insurance",
+      "path": "documents/insurance-glossary.txt",
+      "kind": "glossary",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 1,
+      "authority": 2,
+      "cadence_seconds": 604800,
+      "effective_from": "2025-01-01"
+    },
+    {
+      "id": "investment-policy",
+      "domain": "investment",
+      "path": "documents/investment-policy.txt",
+      "kind": "policy",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 0,
+      "authority": 1,
+      "cadence_seconds": 86400,
+      "effective_from": "2025-01-01"
+    },
+    {
+      "id": "investment-glossary",
+      "domain": "investment",
+      "path": "documents/investment-glossary.txt",
+      "kind": "glossary",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 1,
+      "authority": 2,
+      "cadence_seconds": 604800,
+      "effective_from": "2025-01-01"
+    },
+    {
+      "id": "reporting-policy",
+      "domain": "reporting",
+      "path": "documents/reporting-policy.txt",
+      "kind": "policy",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 0,
+      "authority": 1,
+      "cadence_seconds": 86400,
+      "effective_from": "2025-01-01"
+    },
+    {
+      "id": "reporting-glossary",
+      "domain": "reporting",
+      "path": "documents/reporting-glossary.txt",
+      "kind": "glossary",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 1,
+      "authority": 2,
+      "cadence_seconds": 604800,
+      "effective_from": "2025-01-01"
+    },
+    {
+      "id": "risk-policy",
+      "domain": "risk",
+      "path": "documents/risk-policy.txt",
+      "kind": "policy",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 0,
+      "authority": 1,
+      "cadence_seconds": 86400,
+      "effective_from": "2025-01-01"
+    },
+    {
+      "id": "risk-glossary",
+      "domain": "risk",
+      "path": "documents/risk-glossary.txt",
+      "kind": "glossary",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 1,
+      "authority": 2,
+      "cadence_seconds": 604800,
+      "effective_from": "2025-01-01"
+    },
+    {
+      "id": "tax-policy",
+      "domain": "tax",
+      "path": "documents/tax-policy.txt",
+      "kind": "policy",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 0,
+      "authority": 1,
+      "cadence_seconds": 86400,
+      "effective_from": "2025-01-01"
+    },
+    {
+      "id": "tax-glossary",
+      "domain": "tax",
+      "path": "documents/tax-glossary.txt",
+      "kind": "glossary",
+      "allowed": true,
+      "classification": "synthetic",
+      "priority": 1,
+      "authority": 2,
+      "cadence_seconds": 604800,
+      "effective_from": "2025-01-01"
+    }
+  ]
+}

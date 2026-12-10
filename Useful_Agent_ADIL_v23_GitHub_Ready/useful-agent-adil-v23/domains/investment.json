@@ -1,0 +1,46 @@
+{
+  "id": "investment",
+  "name": "Investment Operations",
+  "owner": "Investment operations",
+  "version": "1.0.0",
+  "taxonomy": [
+    "verified",
+    "unverified",
+    "missing"
+  ],
+  "ontology": [
+    "subject",
+    "evidence",
+    "finding",
+    "control",
+    "review"
+  ],
+  "workflow": "Settlement exception review",
+  "policy": {
+    "id": "investment.demo.evidence",
+    "description": "Synthetic demonstration only: require an independently verified evidence record before recommending review completion. Not a regulatory rule.",
+    "required_type": "Settlement confirmation",
+    "required_field": "settlement_verified",
+    "finding": "Settlement confirmation missing",
+    "action": "Reconcile settlement with operations."
+  },
+  "fixture": {
+    "title": "Settlement exception review",
+    "evidence": [
+      {
+        "id": "E-001",
+        "type": "Trade ledger",
+        "text": "Synthetic source record for Settlement exception review",
+        "attributes": {}
+      },
+      {
+        "id": "E-002",
+        "type": "Settlement confirmation",
+        "text": "Synthetic verification status: not verified",
+        "attributes": {
+          "settlement_verified": false
+        }
+      }
+    ]
+  }
+}

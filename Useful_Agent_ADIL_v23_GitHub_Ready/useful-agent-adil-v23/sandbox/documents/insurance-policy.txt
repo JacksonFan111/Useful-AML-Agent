@@ -1,0 +1,4 @@
+Synthetic Insurance policy.
+The term coverage schedule means coverage confirmation.
+The term insured benefit statement means coverage confirmation.
+The coverage confirmation requires human review.

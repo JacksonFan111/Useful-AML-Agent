@@ -1,0 +1,13 @@
+services:
+  adil:
+    build: .
+    ports: ["127.0.0.1:4567:4567"]
+    volumes: ["adil-data:/data"]
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: ["ALL"]
+    read_only: true
+    tmpfs: ["/tmp"]
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+volumes:
+  adil-data:

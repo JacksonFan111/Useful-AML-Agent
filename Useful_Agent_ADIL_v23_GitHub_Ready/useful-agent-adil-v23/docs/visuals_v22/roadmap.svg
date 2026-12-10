@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect width="1200" height="610" fill="white"/>
+<text x="38" y="40" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#142B3B" text-anchor="start">From an engineered system to a useful product</text>
+<text x="38" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#536C7B" text-anchor="start">Acceptance is empirical: add complexity only when it improves independently evaluated task outcomes.</text>
+<line x1="38" y1="88" x2="1162" y2="88" stroke="#CAD8DD" stroke-width="1"/>
+<rect x="38" y="142" width="258" height="304" rx="14" fill="#E7F4F0" stroke="#007F73" stroke-width="2"/>
+<text x="58" y="184" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="700" fill="#007F73" text-anchor="start">01</text>
+<text x="58" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#142B3B" text-anchor="start">Local prototype</text>
+<text x="58" y="278" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Native reporting</text>
+<text x="58" y="313" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Frozen oracle</text>
+<text x="58" y="348" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Memory changesets</text>
+<rect x="326" y="142" width="258" height="304" rx="14" fill="#F1EEFA" stroke="#6654B8" stroke-width="2"/>
+<text x="346" y="184" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="700" fill="#6654B8" text-anchor="start">02</text>
+<text x="346" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#142B3B" text-anchor="start">Real model eval</text>
+<text x="346" y="278" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Same provider + tools</text>
+<text x="346" y="313" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Direct vs RAG vs ADIL</text>
+<text x="346" y="348" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Compare cost + success</text>
+<rect x="614" y="142" width="258" height="304" rx="14" fill="#FFF0D9" stroke="#A65E13" stroke-width="2"/>
+<text x="634" y="184" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="700" fill="#A65E13" text-anchor="start">03</text>
+<text x="634" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#142B3B" text-anchor="start">Design partners</text>
+<text x="634" y="278" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Independent labels</text>
+<text x="634" y="313" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Correction time</text>
+<text x="634" y="348" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Review workflow</text>
+<rect x="902" y="142" width="258" height="304" rx="14" fill="#F3F7F8" stroke="#536C7B" stroke-width="2"/>
+<text x="922" y="184" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="700" fill="#536C7B" text-anchor="start">04</text>
+<text x="922" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#142B3B" text-anchor="start">Scale selectively</text>
+<text x="922" y="278" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Measure bottlenecks</text>
+<text x="922" y="313" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Postgres / identity</text>
+<text x="922" y="348" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#142B3B" text-anchor="start">Only then Rust / workers</text>
+<line x1="296" y1="292" x2="322" y2="292" stroke="#536C7B" stroke-width="2"/>
+<polygon points="322.0,292.0 311.2,297.3 311.2,286.7" fill="#536C7B"/>
+<line x1="584" y1="292" x2="610" y2="292" stroke="#536C7B" stroke-width="2"/>
+<polygon points="610.0,292.0 599.2,297.3 599.2,286.7" fill="#536C7B"/>
+<line x1="872" y1="292" x2="898" y2="292" stroke="#536C7B" stroke-width="2"/>
+<polygon points="898.0,292.0 887.2,297.3 887.2,286.7" fill="#536C7B"/>
+<rect x="38" y="475" width="1124" height="64" rx="12" fill="#102B35" stroke="#102B35" stroke-width="1.5"/>
+<text x="58" y="514" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="start">Success metric: more independently correct, reviewable business tasks per dollar and per hour.</text>
+<line x1="38" y1="573" x2="1162" y2="573" stroke="#CAD8DD" stroke-width="1"/>
+<text x="38" y="595" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">Roadmap, not completed capability. The first commercial application remains financial reporting.</text>
+</svg>

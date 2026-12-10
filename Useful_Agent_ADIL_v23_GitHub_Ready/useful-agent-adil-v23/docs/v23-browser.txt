@@ -1,0 +1,1 @@
+PASS: load prices, calculate, remember preference, rerun, withdraw, narrow viewport; transport=bridge

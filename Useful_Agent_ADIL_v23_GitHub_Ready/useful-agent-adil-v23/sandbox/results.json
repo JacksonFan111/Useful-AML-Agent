@@ -1,0 +1,1238 @@
+[
+  {
+    "domain": "aml",
+    "status": "candidate_ready_for_human_review",
+    "active_pack_sha256": "a63a9ad7948c655a8db8e4731356c9f86c6bd6e1824e8c5e0d3b5359a49df9b8",
+    "active_pack_unchanged": true,
+    "case_preview": [
+      {
+        "input_type": "ubo certificate",
+        "before": null,
+        "after": "beneficial ownership record",
+        "required_type": "Beneficial ownership record",
+        "candidate_matches_policy": true,
+        "baseline_evidence_count": 0,
+        "candidate_evidence_count": 1,
+        "decision": "human_review_required",
+        "shadow_status": "awaiting_review"
+      }
+    ],
+    "plan": {
+      "domain": "aml",
+      "as_of": "2026-12-10T04:11:08Z",
+      "selected": [
+        {
+          "id": "aml-policy",
+          "domain": "aml",
+          "path": "documents/aml-policy.txt",
+          "kind": "policy",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 0,
+          "authority": 1,
+          "cadence_seconds": 86400,
+          "effective_from": "2025-01-01",
+          "bytes": 209
+        },
+        {
+          "id": "aml-glossary",
+          "domain": "aml",
+          "path": "documents/aml-glossary.txt",
+          "kind": "glossary",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 1,
+          "authority": 2,
+          "cadence_seconds": 604800,
+          "effective_from": "2025-01-01",
+          "bytes": 92
+        }
+      ],
+      "skipped": [
+
+      ],
+      "planned_bytes": 301,
+      "budget": {
+        "max_documents": 4,
+        "max_bytes": 16000,
+        "max_document_bytes": 8000
+      }
+    },
+    "events": [
+      {
+        "id": "aml-policy",
+        "status": "ingested"
+      },
+      {
+        "id": "aml-glossary",
+        "status": "ingested"
+      }
+    ],
+    "ledger": {
+      "aml-policy": {
+        "sha256": "315e9edf8716f8c0cc2a9342a40fef2fc0c72909b74069602735a81395466eb0",
+        "checked_at": "2026-12-10T04:11:08Z"
+      },
+      "aml-glossary": {
+        "sha256": "90d0f66f5754f3272715b8212b0edd82062e2297578ec88b6cd9ed8b701af4f0",
+        "checked_at": "2026-12-10T04:11:08Z"
+      }
+    },
+    "claims": [
+      {
+        "kind": "alias",
+        "subject": "ownership declaration",
+        "status": "draft",
+        "value": "beneficial ownership record",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "ownership declaration",
+            "value": "beneficial ownership record",
+            "source_id": "aml-policy",
+            "authority": 1,
+            "line": 2,
+            "quote": "The term ownership declaration means beneficial ownership record.",
+            "sha256": "315e9edf8716f8c0cc2a9342a40fef2fc0c72909b74069602735a81395466eb0"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "ubo certificate",
+        "status": "draft",
+        "value": "beneficial ownership record",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "ubo certificate",
+            "value": "beneficial ownership record",
+            "source_id": "aml-policy",
+            "authority": 1,
+            "line": 3,
+            "quote": "The term ubo certificate means beneficial ownership record.",
+            "sha256": "315e9edf8716f8c0cc2a9342a40fef2fc0c72909b74069602735a81395466eb0"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "require",
+        "subject": "beneficial ownership record",
+        "status": "draft",
+        "value": "human review",
+        "evidence": [
+          {
+            "kind": "require",
+            "subject": "beneficial ownership record",
+            "value": "human review",
+            "source_id": "aml-policy",
+            "authority": 1,
+            "line": 4,
+            "quote": "The beneficial ownership record requires human review.",
+            "sha256": "315e9edf8716f8c0cc2a9342a40fef2fc0c72909b74069602735a81395466eb0"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "beneficial ownership record",
+        "status": "draft",
+        "value": "beneficial ownership record",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "beneficial ownership record",
+            "value": "beneficial ownership record",
+            "source_id": "aml-glossary",
+            "authority": 2,
+            "line": 2,
+            "quote": "The term beneficial ownership record means beneficial ownership record.",
+            "sha256": "90d0f66f5754f3272715b8212b0edd82062e2297578ec88b6cd9ed8b701af4f0"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      }
+    ],
+    "evidence_valid": true,
+    "iterations": [
+      {
+        "iteration": 0,
+        "development": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "iteration": 1,
+        "development": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "change_count": 2
+      }
+    ],
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "candidate_mapping": {
+      "beneficial ownership record": "beneficial ownership record",
+      "ownership declaration": "beneficial ownership record",
+      "ubo certificate": "beneficial ownership record"
+    },
+    "release": "not_published",
+    "corpus_size": 2,
+    "snapshot_sha256": "e606b5642e803991425ac7992dd5f9d3f661699f68905155d004027373ba214c",
+    "limitations": [
+      "Synthetic documents with two supported natural-language templates and explicit rules only",
+      "Held-out inputs are distinct fixture strings, not independent institutions",
+      "No live model or production source used"
+    ]
+  },
+  {
+    "domain": "insurance",
+    "status": "candidate_ready_for_human_review",
+    "active_pack_sha256": "f01924003080d6d6d3e9c0b26e18008734638ad1d108cdb55c6b58959af1a33a",
+    "active_pack_unchanged": true,
+    "case_preview": [
+      {
+        "input_type": "insured benefit statement",
+        "before": null,
+        "after": "coverage confirmation",
+        "required_type": "Coverage confirmation",
+        "candidate_matches_policy": true,
+        "baseline_evidence_count": 0,
+        "candidate_evidence_count": 1,
+        "decision": "human_review_required",
+        "shadow_status": "awaiting_review"
+      }
+    ],
+    "plan": {
+      "domain": "insurance",
+      "as_of": "2026-12-10T04:11:08Z",
+      "selected": [
+        {
+          "id": "insurance-policy",
+          "domain": "insurance",
+          "path": "documents/insurance-policy.txt",
+          "kind": "policy",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 0,
+          "authority": 1,
+          "cadence_seconds": 86400,
+          "effective_from": "2025-01-01",
+          "bytes": 197
+        },
+        {
+          "id": "insurance-glossary",
+          "domain": "insurance",
+          "path": "documents/insurance-glossary.txt",
+          "kind": "glossary",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 1,
+          "authority": 2,
+          "cadence_seconds": 604800,
+          "effective_from": "2025-01-01",
+          "bytes": 80
+        }
+      ],
+      "skipped": [
+
+      ],
+      "planned_bytes": 277,
+      "budget": {
+        "max_documents": 4,
+        "max_bytes": 16000,
+        "max_document_bytes": 8000
+      }
+    },
+    "events": [
+      {
+        "id": "insurance-policy",
+        "status": "ingested"
+      },
+      {
+        "id": "insurance-glossary",
+        "status": "ingested"
+      }
+    ],
+    "ledger": {
+      "insurance-policy": {
+        "sha256": "860ef552ed815e37ecdfb9373f61164182e09faadee47aeba47b4c03da7a15b6",
+        "checked_at": "2026-12-10T04:11:08Z"
+      },
+      "insurance-glossary": {
+        "sha256": "c5bca269f8f0f5ae60a21137836d601c29b930da74a4b3b5e962030c6210a5e0",
+        "checked_at": "2026-12-10T04:11:08Z"
+      }
+    },
+    "claims": [
+      {
+        "kind": "alias",
+        "subject": "coverage schedule",
+        "status": "draft",
+        "value": "coverage confirmation",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "coverage schedule",
+            "value": "coverage confirmation",
+            "source_id": "insurance-policy",
+            "authority": 1,
+            "line": 2,
+            "quote": "The term coverage schedule means coverage confirmation.",
+            "sha256": "860ef552ed815e37ecdfb9373f61164182e09faadee47aeba47b4c03da7a15b6"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "insured benefit statement",
+        "status": "draft",
+        "value": "coverage confirmation",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "insured benefit statement",
+            "value": "coverage confirmation",
+            "source_id": "insurance-policy",
+            "authority": 1,
+            "line": 3,
+            "quote": "The term insured benefit statement means coverage confirmation.",
+            "sha256": "860ef552ed815e37ecdfb9373f61164182e09faadee47aeba47b4c03da7a15b6"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "require",
+        "subject": "coverage confirmation",
+        "status": "draft",
+        "value": "human review",
+        "evidence": [
+          {
+            "kind": "require",
+            "subject": "coverage confirmation",
+            "value": "human review",
+            "source_id": "insurance-policy",
+            "authority": 1,
+            "line": 4,
+            "quote": "The coverage confirmation requires human review.",
+            "sha256": "860ef552ed815e37ecdfb9373f61164182e09faadee47aeba47b4c03da7a15b6"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "coverage confirmation",
+        "status": "draft",
+        "value": "coverage confirmation",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "coverage confirmation",
+            "value": "coverage confirmation",
+            "source_id": "insurance-glossary",
+            "authority": 2,
+            "line": 2,
+            "quote": "The term coverage confirmation means coverage confirmation.",
+            "sha256": "c5bca269f8f0f5ae60a21137836d601c29b930da74a4b3b5e962030c6210a5e0"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      }
+    ],
+    "evidence_valid": true,
+    "iterations": [
+      {
+        "iteration": 0,
+        "development": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "iteration": 1,
+        "development": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "change_count": 2
+      }
+    ],
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "candidate_mapping": {
+      "coverage confirmation": "coverage confirmation",
+      "coverage schedule": "coverage confirmation",
+      "insured benefit statement": "coverage confirmation"
+    },
+    "release": "not_published",
+    "corpus_size": 2,
+    "snapshot_sha256": "c0969ced9450d6b490555b4471783ad32962b4f0034667929912bd3e96e6ea79",
+    "limitations": [
+      "Synthetic documents with two supported natural-language templates and explicit rules only",
+      "Held-out inputs are distinct fixture strings, not independent institutions",
+      "No live model or production source used"
+    ]
+  },
+  {
+    "domain": "investment",
+    "status": "candidate_ready_for_human_review",
+    "active_pack_sha256": "195e4c80cd93245c85a24c5ef6372405520c9af94dc8e9966a54a93dc128d3a3",
+    "active_pack_unchanged": true,
+    "case_preview": [
+      {
+        "input_type": "trade completion notice",
+        "before": null,
+        "after": "settlement confirmation",
+        "required_type": "Settlement confirmation",
+        "candidate_matches_policy": true,
+        "baseline_evidence_count": 0,
+        "candidate_evidence_count": 1,
+        "decision": "human_review_required",
+        "shadow_status": "awaiting_review"
+      }
+    ],
+    "plan": {
+      "domain": "investment",
+      "as_of": "2026-12-10T04:11:08Z",
+      "selected": [
+        {
+          "id": "investment-policy",
+          "domain": "investment",
+          "path": "documents/investment-policy.txt",
+          "kind": "policy",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 0,
+          "authority": 1,
+          "cadence_seconds": 86400,
+          "effective_from": "2025-01-01",
+          "bytes": 213
+        },
+        {
+          "id": "investment-glossary",
+          "domain": "investment",
+          "path": "documents/investment-glossary.txt",
+          "kind": "glossary",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 1,
+          "authority": 2,
+          "cadence_seconds": 604800,
+          "effective_from": "2025-01-01",
+          "bytes": 84
+        }
+      ],
+      "skipped": [
+
+      ],
+      "planned_bytes": 297,
+      "budget": {
+        "max_documents": 4,
+        "max_bytes": 16000,
+        "max_document_bytes": 8000
+      }
+    },
+    "events": [
+      {
+        "id": "investment-policy",
+        "status": "ingested"
+      },
+      {
+        "id": "investment-glossary",
+        "status": "ingested"
+      }
+    ],
+    "ledger": {
+      "investment-policy": {
+        "sha256": "c69fa3ece079b788b560e5024fb01a04f448188bee613255794a3dda8f51ac33",
+        "checked_at": "2026-12-10T04:11:08Z"
+      },
+      "investment-glossary": {
+        "sha256": "2a106eb0dc61613882ac1cc92891a474e2a206727939dbbcd937bc01be9a8ec1",
+        "checked_at": "2026-12-10T04:11:08Z"
+      }
+    },
+    "claims": [
+      {
+        "kind": "alias",
+        "subject": "settlement advice",
+        "status": "draft",
+        "value": "settlement confirmation",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "settlement advice",
+            "value": "settlement confirmation",
+            "source_id": "investment-policy",
+            "authority": 1,
+            "line": 2,
+            "quote": "The term settlement advice means settlement confirmation.",
+            "sha256": "c69fa3ece079b788b560e5024fb01a04f448188bee613255794a3dda8f51ac33"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "trade completion notice",
+        "status": "draft",
+        "value": "settlement confirmation",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "trade completion notice",
+            "value": "settlement confirmation",
+            "source_id": "investment-policy",
+            "authority": 1,
+            "line": 3,
+            "quote": "The term trade completion notice means settlement confirmation.",
+            "sha256": "c69fa3ece079b788b560e5024fb01a04f448188bee613255794a3dda8f51ac33"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "require",
+        "subject": "settlement confirmation",
+        "status": "draft",
+        "value": "human review",
+        "evidence": [
+          {
+            "kind": "require",
+            "subject": "settlement confirmation",
+            "value": "human review",
+            "source_id": "investment-policy",
+            "authority": 1,
+            "line": 4,
+            "quote": "The settlement confirmation requires human review.",
+            "sha256": "c69fa3ece079b788b560e5024fb01a04f448188bee613255794a3dda8f51ac33"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "settlement confirmation",
+        "status": "draft",
+        "value": "settlement confirmation",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "settlement confirmation",
+            "value": "settlement confirmation",
+            "source_id": "investment-glossary",
+            "authority": 2,
+            "line": 2,
+            "quote": "The term settlement confirmation means settlement confirmation.",
+            "sha256": "2a106eb0dc61613882ac1cc92891a474e2a206727939dbbcd937bc01be9a8ec1"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      }
+    ],
+    "evidence_valid": true,
+    "iterations": [
+      {
+        "iteration": 0,
+        "development": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "iteration": 1,
+        "development": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "change_count": 2
+      }
+    ],
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "candidate_mapping": {
+      "settlement confirmation": "settlement confirmation",
+      "settlement advice": "settlement confirmation",
+      "trade completion notice": "settlement confirmation"
+    },
+    "release": "not_published",
+    "corpus_size": 2,
+    "snapshot_sha256": "9923557296b8b968e236485b993b12765e8315c7f82f9895a134ed241aadf41c",
+    "limitations": [
+      "Synthetic documents with two supported natural-language templates and explicit rules only",
+      "Held-out inputs are distinct fixture strings, not independent institutions",
+      "No live model or production source used"
+    ]
+  },
+  {
+    "domain": "reporting",
+    "status": "candidate_ready_for_human_review",
+    "active_pack_sha256": "223f75631ed002cf3e06a5d8e603b79af1d6d5d70cb24e20b6ff0bcfd712fb9c",
+    "active_pack_unchanged": true,
+    "case_preview": [
+      {
+        "input_type": "filing control report",
+        "before": null,
+        "after": "reconciliation sign-off",
+        "required_type": "Reconciliation sign-off",
+        "candidate_matches_policy": true,
+        "baseline_evidence_count": 0,
+        "candidate_evidence_count": 1,
+        "decision": "human_review_required",
+        "shadow_status": "awaiting_review"
+      }
+    ],
+    "plan": {
+      "domain": "reporting",
+      "as_of": "2026-12-10T04:11:08Z",
+      "selected": [
+        {
+          "id": "reporting-policy",
+          "domain": "reporting",
+          "path": "documents/reporting-policy.txt",
+          "kind": "policy",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 0,
+          "authority": 1,
+          "cadence_seconds": 86400,
+          "effective_from": "2025-01-01",
+          "bytes": 213
+        },
+        {
+          "id": "reporting-glossary",
+          "domain": "reporting",
+          "path": "documents/reporting-glossary.txt",
+          "kind": "glossary",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 1,
+          "authority": 2,
+          "cadence_seconds": 604800,
+          "effective_from": "2025-01-01",
+          "bytes": 84
+        }
+      ],
+      "skipped": [
+
+      ],
+      "planned_bytes": 297,
+      "budget": {
+        "max_documents": 4,
+        "max_bytes": 16000,
+        "max_document_bytes": 8000
+      }
+    },
+    "events": [
+      {
+        "id": "reporting-policy",
+        "status": "ingested"
+      },
+      {
+        "id": "reporting-glossary",
+        "status": "ingested"
+      }
+    ],
+    "ledger": {
+      "reporting-policy": {
+        "sha256": "5f2e2897f7b87a643112ba4c1a39435175c89ddeb45bae29ceef4d45222492dd",
+        "checked_at": "2026-12-10T04:11:08Z"
+      },
+      "reporting-glossary": {
+        "sha256": "83545b30d66e978de9bab5583aa7e81f0e502c06a45ab4a5ae4d7a50ae5606f0",
+        "checked_at": "2026-12-10T04:11:08Z"
+      }
+    },
+    "claims": [
+      {
+        "kind": "alias",
+        "subject": "reconciliation sheet",
+        "status": "draft",
+        "value": "reconciliation sign-off",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "reconciliation sheet",
+            "value": "reconciliation sign-off",
+            "source_id": "reporting-policy",
+            "authority": 1,
+            "line": 2,
+            "quote": "The term reconciliation sheet means reconciliation sign-off.",
+            "sha256": "5f2e2897f7b87a643112ba4c1a39435175c89ddeb45bae29ceef4d45222492dd"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "filing control report",
+        "status": "draft",
+        "value": "reconciliation sign-off",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "filing control report",
+            "value": "reconciliation sign-off",
+            "source_id": "reporting-policy",
+            "authority": 1,
+            "line": 3,
+            "quote": "The term filing control report means reconciliation sign-off.",
+            "sha256": "5f2e2897f7b87a643112ba4c1a39435175c89ddeb45bae29ceef4d45222492dd"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "require",
+        "subject": "reconciliation sign-off",
+        "status": "draft",
+        "value": "human review",
+        "evidence": [
+          {
+            "kind": "require",
+            "subject": "reconciliation sign-off",
+            "value": "human review",
+            "source_id": "reporting-policy",
+            "authority": 1,
+            "line": 4,
+            "quote": "The reconciliation sign-off requires human review.",
+            "sha256": "5f2e2897f7b87a643112ba4c1a39435175c89ddeb45bae29ceef4d45222492dd"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "reconciliation sign-off",
+        "status": "draft",
+        "value": "reconciliation sign-off",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "reconciliation sign-off",
+            "value": "reconciliation sign-off",
+            "source_id": "reporting-glossary",
+            "authority": 2,
+            "line": 2,
+            "quote": "The term reconciliation sign-off means reconciliation sign-off.",
+            "sha256": "83545b30d66e978de9bab5583aa7e81f0e502c06a45ab4a5ae4d7a50ae5606f0"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      }
+    ],
+    "evidence_valid": true,
+    "iterations": [
+      {
+        "iteration": 0,
+        "development": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "iteration": 1,
+        "development": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "change_count": 2
+      }
+    ],
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "candidate_mapping": {
+      "reconciliation sign-off": "reconciliation sign-off",
+      "reconciliation sheet": "reconciliation sign-off",
+      "filing control report": "reconciliation sign-off"
+    },
+    "release": "not_published",
+    "corpus_size": 2,
+    "snapshot_sha256": "93832ca13931dba5674710a00422ccf095cb6d9bf9ba404472c8527403a116c1",
+    "limitations": [
+      "Synthetic documents with two supported natural-language templates and explicit rules only",
+      "Held-out inputs are distinct fixture strings, not independent institutions",
+      "No live model or production source used"
+    ]
+  },
+  {
+    "domain": "risk",
+    "status": "candidate_ready_for_human_review",
+    "active_pack_sha256": "f3ccaf08255afc5a26173ad5655523a7a6fff83a1e7039b1ccc09859afa5383f",
+    "active_pack_unchanged": true,
+    "case_preview": [
+      {
+        "input_type": "assurance worksheet",
+        "before": null,
+        "after": "control test evidence",
+        "required_type": "Control test evidence",
+        "candidate_matches_policy": true,
+        "baseline_evidence_count": 0,
+        "candidate_evidence_count": 1,
+        "decision": "human_review_required",
+        "shadow_status": "awaiting_review"
+      }
+    ],
+    "plan": {
+      "domain": "risk",
+      "as_of": "2026-12-10T04:11:08Z",
+      "selected": [
+        {
+          "id": "risk-policy",
+          "domain": "risk",
+          "path": "documents/risk-policy.txt",
+          "kind": "policy",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 0,
+          "authority": 1,
+          "cadence_seconds": 86400,
+          "effective_from": "2025-01-01",
+          "bytes": 199
+        },
+        {
+          "id": "risk-glossary",
+          "domain": "risk",
+          "path": "documents/risk-glossary.txt",
+          "kind": "glossary",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 1,
+          "authority": 2,
+          "cadence_seconds": 604800,
+          "effective_from": "2025-01-01",
+          "bytes": 80
+        }
+      ],
+      "skipped": [
+
+      ],
+      "planned_bytes": 279,
+      "budget": {
+        "max_documents": 4,
+        "max_bytes": 16000,
+        "max_document_bytes": 8000
+      }
+    },
+    "events": [
+      {
+        "id": "risk-policy",
+        "status": "ingested"
+      },
+      {
+        "id": "risk-glossary",
+        "status": "ingested"
+      }
+    ],
+    "ledger": {
+      "risk-policy": {
+        "sha256": "da819926d645fd93b8834bf05b81c96fce6630d8cd73e14cd60e6130bb06c1de",
+        "checked_at": "2026-12-10T04:11:08Z"
+      },
+      "risk-glossary": {
+        "sha256": "8f60663dfd8be86c92b09d7c3cb51ebe880c1d48faaa51ab8a64516081965785",
+        "checked_at": "2026-12-10T04:11:08Z"
+      }
+    },
+    "claims": [
+      {
+        "kind": "alias",
+        "subject": "control test record",
+        "status": "draft",
+        "value": "control test evidence",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "control test record",
+            "value": "control test evidence",
+            "source_id": "risk-policy",
+            "authority": 1,
+            "line": 2,
+            "quote": "The term control test record means control test evidence.",
+            "sha256": "da819926d645fd93b8834bf05b81c96fce6630d8cd73e14cd60e6130bb06c1de"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "assurance worksheet",
+        "status": "draft",
+        "value": "control test evidence",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "assurance worksheet",
+            "value": "control test evidence",
+            "source_id": "risk-policy",
+            "authority": 1,
+            "line": 3,
+            "quote": "The term assurance worksheet means control test evidence.",
+            "sha256": "da819926d645fd93b8834bf05b81c96fce6630d8cd73e14cd60e6130bb06c1de"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "require",
+        "subject": "control test evidence",
+        "status": "draft",
+        "value": "human review",
+        "evidence": [
+          {
+            "kind": "require",
+            "subject": "control test evidence",
+            "value": "human review",
+            "source_id": "risk-policy",
+            "authority": 1,
+            "line": 4,
+            "quote": "The control test evidence requires human review.",
+            "sha256": "da819926d645fd93b8834bf05b81c96fce6630d8cd73e14cd60e6130bb06c1de"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "control test evidence",
+        "status": "draft",
+        "value": "control test evidence",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "control test evidence",
+            "value": "control test evidence",
+            "source_id": "risk-glossary",
+            "authority": 2,
+            "line": 2,
+            "quote": "The term control test evidence means control test evidence.",
+            "sha256": "8f60663dfd8be86c92b09d7c3cb51ebe880c1d48faaa51ab8a64516081965785"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      }
+    ],
+    "evidence_valid": true,
+    "iterations": [
+      {
+        "iteration": 0,
+        "development": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "iteration": 1,
+        "development": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "change_count": 2
+      }
+    ],
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "candidate_mapping": {
+      "control test evidence": "control test evidence",
+      "control test record": "control test evidence",
+      "assurance worksheet": "control test evidence"
+    },
+    "release": "not_published",
+    "corpus_size": 2,
+    "snapshot_sha256": "c77f1e4aff192b32453ad1058e2e385d56f31e40b58fc21823caf2c050e1409a",
+    "limitations": [
+      "Synthetic documents with two supported natural-language templates and explicit rules only",
+      "Held-out inputs are distinct fixture strings, not independent institutions",
+      "No live model or production source used"
+    ]
+  },
+  {
+    "domain": "tax",
+    "status": "candidate_ready_for_human_review",
+    "active_pack_sha256": "57e2a316254da60190cfe79b671d4c50eef6c0855d93b3be82a0a331aac71860",
+    "active_pack_unchanged": true,
+    "case_preview": [
+      {
+        "input_type": "offshore holding classification",
+        "before": null,
+        "after": "approved tax classification",
+        "required_type": "Approved tax classification",
+        "candidate_matches_policy": true,
+        "baseline_evidence_count": 0,
+        "candidate_evidence_count": 1,
+        "decision": "human_review_required",
+        "shadow_status": "awaiting_review"
+      }
+    ],
+    "plan": {
+      "domain": "tax",
+      "as_of": "2026-12-10T04:11:08Z",
+      "selected": [
+        {
+          "id": "tax-policy",
+          "domain": "tax",
+          "path": "documents/tax-policy.txt",
+          "kind": "policy",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 0,
+          "authority": 1,
+          "cadence_seconds": 86400,
+          "effective_from": "2025-01-01",
+          "bytes": 224
+        },
+        {
+          "id": "tax-glossary",
+          "domain": "tax",
+          "path": "documents/tax-glossary.txt",
+          "kind": "glossary",
+          "allowed": true,
+          "classification": "synthetic",
+          "priority": 1,
+          "authority": 2,
+          "cadence_seconds": 604800,
+          "effective_from": "2025-01-01",
+          "bytes": 92
+        }
+      ],
+      "skipped": [
+
+      ],
+      "planned_bytes": 316,
+      "budget": {
+        "max_documents": 4,
+        "max_bytes": 16000,
+        "max_document_bytes": 8000
+      }
+    },
+    "events": [
+      {
+        "id": "tax-policy",
+        "status": "ingested"
+      },
+      {
+        "id": "tax-glossary",
+        "status": "ingested"
+      }
+    ],
+    "ledger": {
+      "tax-policy": {
+        "sha256": "a6ee133a4d41326abc59608be235e43b36e9504ef7dbd1ff7279b2fced8826d2",
+        "checked_at": "2026-12-10T04:11:08Z"
+      },
+      "tax-glossary": {
+        "sha256": "ba9516f47efaadd9719c0c580be453df4ea6cf9daa7bd09177260ec22288f556",
+        "checked_at": "2026-12-10T04:11:08Z"
+      }
+    },
+    "claims": [
+      {
+        "kind": "alias",
+        "subject": "foreign asset review",
+        "status": "draft",
+        "value": "approved tax classification",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "foreign asset review",
+            "value": "approved tax classification",
+            "source_id": "tax-policy",
+            "authority": 1,
+            "line": 2,
+            "quote": "The term foreign asset review means approved tax classification.",
+            "sha256": "a6ee133a4d41326abc59608be235e43b36e9504ef7dbd1ff7279b2fced8826d2"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "offshore holding classification",
+        "status": "draft",
+        "value": "approved tax classification",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "offshore holding classification",
+            "value": "approved tax classification",
+            "source_id": "tax-policy",
+            "authority": 1,
+            "line": 3,
+            "quote": "The term offshore holding classification means approved tax classification.",
+            "sha256": "a6ee133a4d41326abc59608be235e43b36e9504ef7dbd1ff7279b2fced8826d2"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "require",
+        "subject": "approved tax classification",
+        "status": "draft",
+        "value": "human review",
+        "evidence": [
+          {
+            "kind": "require",
+            "subject": "approved tax classification",
+            "value": "human review",
+            "source_id": "tax-policy",
+            "authority": 1,
+            "line": 4,
+            "quote": "The approved tax classification requires human review.",
+            "sha256": "a6ee133a4d41326abc59608be235e43b36e9504ef7dbd1ff7279b2fced8826d2"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      },
+      {
+        "kind": "alias",
+        "subject": "approved tax classification",
+        "status": "draft",
+        "value": "approved tax classification",
+        "evidence": [
+          {
+            "kind": "alias",
+            "subject": "approved tax classification",
+            "value": "approved tax classification",
+            "source_id": "tax-glossary",
+            "authority": 2,
+            "line": 2,
+            "quote": "The term approved tax classification means approved tax classification.",
+            "sha256": "ba9516f47efaadd9719c0c580be453df4ea6cf9daa7bd09177260ec22288f556"
+          }
+        ],
+        "rationale": "Highest-ranked effective source; lower-ranked evidence retained."
+      }
+    ],
+    "evidence_valid": true,
+    "iterations": [
+      {
+        "iteration": 0,
+        "development": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        }
+      },
+      {
+        "iteration": 1,
+        "development": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "change_count": 2
+      }
+    ],
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "candidate_mapping": {
+      "approved tax classification": "approved tax classification",
+      "foreign asset review": "approved tax classification",
+      "offshore holding classification": "approved tax classification"
+    },
+    "release": "not_published",
+    "corpus_size": 2,
+    "snapshot_sha256": "328db642d8c6ecb9b99888eb3445df96021ee05593dfbca4dbd8b2f2f296a7cb",
+    "limitations": [
+      "Synthetic documents with two supported natural-language templates and explicit rules only",
+      "Held-out inputs are distinct fixture strings, not independent institutions",
+      "No live model or production source used"
+    ]
+  }
+]

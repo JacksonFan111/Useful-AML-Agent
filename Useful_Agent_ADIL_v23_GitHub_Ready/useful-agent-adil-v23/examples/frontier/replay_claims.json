@@ -1,0 +1,1 @@
+[{"kind":"rule","statement":"Measure closing balances at quarter end.","applicability":"Synthetic quarterly reporting exercise","owner_role":"Reporting owner","evidence":[{"source_id":"S1","locator":"line 1","quote":"Quarter-end balances are measured at the end of the reporting quarter."}]}]

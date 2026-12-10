@@ -1,0 +1,164 @@
+{
+  "aml": {
+    "baseline": {
+      "beneficial ownership record": "beneficial ownership record"
+    },
+    "development": [
+      {
+        "input": "ownership declaration",
+        "expected": "beneficial ownership record"
+      }
+    ],
+    "heldout": [
+      {
+        "input": "ubo certificate",
+        "expected": "beneficial ownership record"
+      },
+      {
+        "input": "unrecognized artifact",
+        "expected": null
+      }
+    ],
+    "regression": [
+      {
+        "input": "beneficial ownership record",
+        "expected": "beneficial ownership record"
+      }
+    ]
+  },
+  "insurance": {
+    "baseline": {
+      "coverage confirmation": "coverage confirmation"
+    },
+    "development": [
+      {
+        "input": "coverage schedule",
+        "expected": "coverage confirmation"
+      }
+    ],
+    "heldout": [
+      {
+        "input": "insured benefit statement",
+        "expected": "coverage confirmation"
+      },
+      {
+        "input": "unrecognized artifact",
+        "expected": null
+      }
+    ],
+    "regression": [
+      {
+        "input": "coverage confirmation",
+        "expected": "coverage confirmation"
+      }
+    ]
+  },
+  "investment": {
+    "baseline": {
+      "settlement confirmation": "settlement confirmation"
+    },
+    "development": [
+      {
+        "input": "settlement advice",
+        "expected": "settlement confirmation"
+      }
+    ],
+    "heldout": [
+      {
+        "input": "trade completion notice",
+        "expected": "settlement confirmation"
+      },
+      {
+        "input": "unrecognized artifact",
+        "expected": null
+      }
+    ],
+    "regression": [
+      {
+        "input": "settlement confirmation",
+        "expected": "settlement confirmation"
+      }
+    ]
+  },
+  "reporting": {
+    "baseline": {
+      "reconciliation sign-off": "reconciliation sign-off"
+    },
+    "development": [
+      {
+        "input": "reconciliation sheet",
+        "expected": "reconciliation sign-off"
+      }
+    ],
+    "heldout": [
+      {
+        "input": "filing control report",
+        "expected": "reconciliation sign-off"
+      },
+      {
+        "input": "unrecognized artifact",
+        "expected": null
+      }
+    ],
+    "regression": [
+      {
+        "input": "reconciliation sign-off",
+        "expected": "reconciliation sign-off"
+      }
+    ]
+  },
+  "risk": {
+    "baseline": {
+      "control test evidence": "control test evidence"
+    },
+    "development": [
+      {
+        "input": "control test record",
+        "expected": "control test evidence"
+      }
+    ],
+    "heldout": [
+      {
+        "input": "assurance worksheet",
+        "expected": "control test evidence"
+      },
+      {
+        "input": "unrecognized artifact",
+        "expected": null
+      }
+    ],
+    "regression": [
+      {
+        "input": "control test evidence",
+        "expected": "control test evidence"
+      }
+    ]
+  },
+  "tax": {
+    "baseline": {
+      "approved tax classification": "approved tax classification"
+    },
+    "development": [
+      {
+        "input": "foreign asset review",
+        "expected": "approved tax classification"
+      }
+    ],
+    "heldout": [
+      {
+        "input": "offshore holding classification",
+        "expected": "approved tax classification"
+      },
+      {
+        "input": "unrecognized artifact",
+        "expected": null
+      }
+    ],
+    "regression": [
+      {
+        "input": "approved tax classification",
+        "expected": "approved tax classification"
+      }
+    ]
+  }
+}

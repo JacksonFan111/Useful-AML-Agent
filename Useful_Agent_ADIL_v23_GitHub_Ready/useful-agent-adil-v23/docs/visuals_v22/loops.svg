@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect width="1200" height="610" fill="white"/>
+<text x="38" y="40" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#142B3B" text-anchor="start">Three verification loops, different jobs</text>
+<text x="38" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#536C7B" text-anchor="start">The local implementation includes frozen fixture loops and a manual learning pass; no live production traffic.</text>
+<line x1="38" y1="88" x2="1162" y2="88" stroke="#CAD8DD" stroke-width="1"/>
+<rect x="40" y="112" width="1120" height="430" rx="12" fill="#F3F7F8" stroke="#CAD8DD" stroke-width="1.5"/>
+<text x="62" y="142" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#6654B8" text-anchor="start">MEMORY LOOP</text>
+<text x="62" y="168" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#536C7B" text-anchor="start">What should future sessions know?</text>
+<rect x="60" y="186" width="1080" height="328" rx="15" fill="#FFFFFF" stroke="#6654B8" stroke-width="2"/>
+<text x="82" y="216" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">OUTER LOOP  /  six frozen extension cases</text>
+<text x="82" y="243" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#536C7B" text-anchor="start">Do corrections survive a broader, fixed case set?</text>
+<rect x="82" y="261" width="1036" height="169" rx="15" fill="#E7F4F0" stroke="#007F73" stroke-width="2"/>
+<text x="102" y="290" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">INNER LOOP  /  four fast development cases</text>
+<rect x="102" y="310" width="224" height="87" rx="12" fill="#FFFFFF" stroke="#007F73" stroke-width="1.5"/>
+<text x="116" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Propose</text>
+<text x="116" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Typed spec</text>
+<rect x="354" y="310" width="224" height="87" rx="12" fill="#FFFFFF" stroke="#007F73" stroke-width="1.5"/>
+<text x="368" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Execute</text>
+<text x="368" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">No-write mode</text>
+<rect x="606" y="310" width="224" height="87" rx="12" fill="#FFFFFF" stroke="#007F73" stroke-width="1.5"/>
+<text x="620" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Compare</text>
+<text x="620" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Oracle checkpoint</text>
+<rect x="858" y="310" width="224" height="87" rx="12" fill="#FFFFFF" stroke="#007F73" stroke-width="1.5"/>
+<text x="872" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Diagnose</text>
+<text x="872" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">First fingerprint</text>
+<line x1="326" y1="354" x2="351" y2="354" stroke="#007F73" stroke-width="2"/>
+<polygon points="351.0,354.0 340.2,359.3 340.2,348.7" fill="#007F73"/>
+<line x1="578" y1="354" x2="603" y2="354" stroke="#007F73" stroke-width="2"/>
+<polygon points="603.0,354.0 592.2,359.3 592.2,348.7" fill="#007F73"/>
+<line x1="830" y1="354" x2="855" y2="354" stroke="#007F73" stroke-width="2"/>
+<polygon points="855.0,354.0 844.2,359.3 844.2,348.7" fill="#007F73"/>
+<path d="M 970 398 V 415 H 214 V 399" fill="none" stroke="#007F73" stroke-width="2"/>
+<line x1="214" y1="415" x2="214" y2="400" stroke="#007F73" stroke-width="2"/>
+<polygon points="214.0,400.0 219.3,410.8 208.7,410.8" fill="#007F73"/>
+<rect x="102" y="445" width="489" height="56" rx="12" fill="#FFF0D9" stroke="#A65E13" stroke-width="1.5"/>
+<text x="116" y="475" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#A65E13" text-anchor="start">Human review gate</text>
+<rect x="606" y="445" width="492" height="56" rx="12" fill="#F1EEFA" stroke="#6654B8" stroke-width="1.5"/>
+<text x="620" y="475" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#6654B8" text-anchor="start">Publish / withdraw advisory notes</text>
+<line x1="591" y1="473" x2="604" y2="473" stroke="#A65E13" stroke-width="2"/>
+<polygon points="604.0,473.0 593.2,478.3 593.2,467.7" fill="#A65E13"/>
+<line x1="38" y1="573" x2="1162" y2="573" stroke="#CAD8DD" stroke-width="1"/>
+<text x="38" y="595" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">Anthropic (2026c) uses local + production + memory loops; ADIL outer loop is a local fixture analogue only.</text>
+</svg>

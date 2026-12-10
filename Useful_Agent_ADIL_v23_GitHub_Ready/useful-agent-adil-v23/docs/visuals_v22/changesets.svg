@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect width="1200" height="610" fill="white"/>
+<text x="38" y="40" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#142B3B" text-anchor="start">Agent-scale changes need cheap, reversible state</text>
+<text x="38" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#536C7B" text-anchor="start">Content-addressed notes + delta history + atomic head update; local SQLite implementation.</text>
+<line x1="38" y1="88" x2="1162" y2="88" stroke="#CAD8DD" stroke-width="1"/>
+<rect x="42" y="121" width="250" height="107" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="56" y="151" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Worker A</text>
+<text x="56" y="177" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Reads head H0</text>
+<text x="56" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Draft note A</text>
+<rect x="42" y="345" width="250" height="107" rx="12" fill="#F1EEFA" stroke="#6654B8" stroke-width="1.5"/>
+<text x="56" y="375" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#6654B8" text-anchor="start">Worker B</text>
+<text x="56" y="401" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Reads head H0</text>
+<text x="56" y="424" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Draft note B</text>
+<rect x="350" y="229" width="250" height="100" rx="12" fill="#F3F7F8" stroke="#536C7B" stroke-width="1.5"/>
+<text x="364" y="259" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#536C7B" text-anchor="start">Head H0</text>
+<text x="364" y="285" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Root revision</text>
+<text x="364" y="308" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">No active notes</text>
+<line x1="292" y1="175" x2="350" y2="257" stroke="#007F73" stroke-width="2"/>
+<polygon points="350.0,257.0 339.4,251.3 348.1,245.1" fill="#007F73"/>
+<line x1="292" y1="398" x2="350" y2="303" stroke="#6654B8" stroke-width="2"/>
+<polygon points="350.0,303.0 348.9,315.0 339.9,309.4" fill="#6654B8"/>
+<rect x="668" y="118" width="250" height="109" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="682" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Commit H1</text>
+<text x="682" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">parent: H0</text>
+<text x="682" y="197" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">+ note A</text>
+<line x1="600" y1="250" x2="668" y2="177" stroke="#007F73" stroke-width="2"/>
+<polygon points="668.0,177.0 664.6,188.5 656.8,181.2" fill="#007F73"/>
+<text x="633" y="137" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#007F73" text-anchor="middle">CAS wins</text>
+<rect x="668" y="345" width="250" height="106" rx="12" fill="#FCEBED" stroke="#B43D48" stroke-width="1.5"/>
+<text x="682" y="375" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#B43D48" text-anchor="start">HTTP 409</text>
+<text x="682" y="401" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Expected H0 ≠ H1</text>
+<text x="682" y="424" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Refresh, review again</text>
+<line x1="600" y1="303" x2="668" y2="392" stroke="#B43D48" stroke-width="2"/>
+<polygon points="668.0,392.0 657.2,386.7 665.7,380.2" fill="#B43D48"/>
+<text x="630" y="355" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#B43D48" text-anchor="middle">stale</text>
+<rect x="966" y="118" width="194" height="109" rx="12" fill="#FFF0D9" stroke="#A65E13" stroke-width="1.5"/>
+<text x="980" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#A65E13" text-anchor="start">Commit H2</text>
+<text x="980" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">parent: H1</text>
+<text x="980" y="197" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">− note A</text>
+<line x1="918" y1="172" x2="963" y2="172" stroke="#007F73" stroke-width="2"/>
+<polygon points="963.0,172.0 952.2,177.3 952.2,166.7" fill="#007F73"/>
+<text x="1063" y="259" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#A65E13" text-anchor="middle">withdrawal</text>
+<rect x="350" y="475" width="810" height="62" rx="12" fill="#F3F7F8" stroke="#CAD8DD" stroke-width="1.5"/>
+<text x="369" y="501" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#142B3B" text-anchor="start">Replay H0 → H1 → H2</text>
+<text x="369" y="523" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#536C7B" text-anchor="start">Active index = ∅; both immutable changesets remain inspectable.</text>
+<line x1="38" y1="573" x2="1162" y2="573" stroke="#CAD8DD" stroke-width="1"/>
+<text x="38" y="595" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">Local CAS serialises writers. No distributed Scion implementation or Git replacement claimed.</text>
+</svg>

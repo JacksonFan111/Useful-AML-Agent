@@ -1,0 +1,46 @@
+{
+  "id": "aml",
+  "name": "AML / CFT",
+  "owner": "Financial crime",
+  "version": "1.0.0",
+  "taxonomy": [
+    "verified",
+    "unverified",
+    "missing"
+  ],
+  "ontology": [
+    "subject",
+    "evidence",
+    "finding",
+    "control",
+    "review"
+  ],
+  "workflow": "Customer ownership review",
+  "policy": {
+    "id": "aml.demo.evidence",
+    "description": "Synthetic demonstration only: require an independently verified evidence record before recommending review completion. Not a regulatory rule.",
+    "required_type": "Beneficial ownership record",
+    "required_field": "ownership_verified",
+    "finding": "Ownership evidence missing",
+    "action": "Confirm beneficial ownership with compliance."
+  },
+  "fixture": {
+    "title": "Customer ownership review",
+    "evidence": [
+      {
+        "id": "E-001",
+        "type": "Customer profile",
+        "text": "Synthetic source record for Customer ownership review",
+        "attributes": {}
+      },
+      {
+        "id": "E-002",
+        "type": "Beneficial ownership record",
+        "text": "Synthetic verification status: not verified",
+        "attributes": {
+          "ownership_verified": false
+        }
+      }
+    ]
+  }
+}

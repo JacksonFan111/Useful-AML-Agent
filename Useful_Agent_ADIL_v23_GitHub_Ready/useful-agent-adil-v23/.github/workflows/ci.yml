@@ -1,0 +1,13 @@
+name: Python regression
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q tests/test_useful_v23.py tests/test_useful_v22.py tests/test_native_v20.py tests/test_frontier_v10.py tests/test_shadow_v12.py
+      - run: python -m pytest -q tests/test_python_v05.py tests/test_kernel_v06.py tests/test_guided_v07.py tests/test_expertise_v08.py tests/test_learning_final.py

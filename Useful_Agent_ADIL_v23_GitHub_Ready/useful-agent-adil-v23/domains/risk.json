@@ -1,0 +1,46 @@
+{
+  "id": "risk",
+  "name": "Enterprise Risk",
+  "owner": "Risk management",
+  "version": "1.0.0",
+  "taxonomy": [
+    "verified",
+    "unverified",
+    "missing"
+  ],
+  "ontology": [
+    "subject",
+    "evidence",
+    "finding",
+    "control",
+    "review"
+  ],
+  "workflow": "Control assurance review",
+  "policy": {
+    "id": "risk.demo.evidence",
+    "description": "Synthetic demonstration only: require an independently verified evidence record before recommending review completion. Not a regulatory rule.",
+    "required_type": "Control test evidence",
+    "required_field": "control_verified",
+    "finding": "Control test evidence missing",
+    "action": "Request control owner verification."
+  },
+  "fixture": {
+    "title": "Control assurance review",
+    "evidence": [
+      {
+        "id": "E-001",
+        "type": "Risk register",
+        "text": "Synthetic source record for Control assurance review",
+        "attributes": {}
+      },
+      {
+        "id": "E-002",
+        "type": "Control test evidence",
+        "text": "Synthetic verification status: not verified",
+        "attributes": {
+          "control_verified": false
+        }
+      }
+    ]
+  }
+}

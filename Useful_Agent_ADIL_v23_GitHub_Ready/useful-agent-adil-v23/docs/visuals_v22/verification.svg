@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect width="1200" height="610" fill="white"/>
+<text x="38" y="40" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#142B3B" text-anchor="start">Verification is a separate engineering discipline</text>
+<text x="38" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#536C7B" text-anchor="start">A fixed oracle judges outputs at semantic checkpoints; a fingerprint contains no business values.</text>
+<line x1="38" y1="88" x2="1162" y2="88" stroke="#CAD8DD" stroke-width="1"/>
+<text x="38" y="146" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Expected</text>
+<text x="38" y="252" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#6654B8" text-anchor="start">Observed</text>
+<rect x="240" y="111" width="205" height="80" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="254" y="141" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Validation</text>
+<text x="254" y="167" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Accept / reject</text>
+<rect x="240" y="217" width="205" height="80" rx="12" fill="#F1EEFA" stroke="#6654B8" stroke-width="1.5"/>
+<text x="254" y="247" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#6654B8" text-anchor="start">Validation</text>
+<text x="254" y="273" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Accept / reject</text>
+<line x1="343" y1="192" x2="343" y2="214" stroke="#007F73" stroke-width="2"/>
+<polygon points="343.0,214.0 337.7,203.2 348.3,203.2" fill="#007F73"/>
+<text x="343" y="326" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#536C7B" text-anchor="middle">match</text>
+<rect x="463" y="111" width="205" height="80" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="477" y="141" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Calculation</text>
+<text x="477" y="167" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Shape · null · amount</text>
+<rect x="463" y="217" width="205" height="80" rx="12" fill="#FCEBED" stroke="#B43D48" stroke-width="1.5"/>
+<text x="477" y="247" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#B43D48" text-anchor="start">Calculation</text>
+<text x="477" y="273" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Shape · null · amount</text>
+<line x1="566" y1="192" x2="566" y2="214" stroke="#B43D48" stroke-width="2"/>
+<polygon points="566.0,214.0 560.7,203.2 571.3,203.2" fill="#B43D48"/>
+<text x="566" y="326" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#B43D48" text-anchor="middle">FIRST DIFF</text>
+<rect x="686" y="111" width="205" height="80" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="700" y="141" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Review</text>
+<text x="700" y="167" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Issues · state</text>
+<rect x="686" y="217" width="205" height="80" rx="12" fill="#F1EEFA" stroke="#6654B8" stroke-width="1.5"/>
+<text x="700" y="247" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#6654B8" text-anchor="start">Review</text>
+<text x="700" y="273" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Issues · state</text>
+<line x1="789" y1="192" x2="789" y2="214" stroke="#007F73" stroke-width="2"/>
+<polygon points="789.0,214.0 783.7,203.2 794.3,203.2" fill="#007F73"/>
+<text x="789" y="326" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#536C7B" text-anchor="middle">not reached</text>
+<rect x="909" y="111" width="205" height="80" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="923" y="141" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Authority</text>
+<text x="923" y="167" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">No submission / write</text>
+<rect x="909" y="217" width="205" height="80" rx="12" fill="#F1EEFA" stroke="#6654B8" stroke-width="1.5"/>
+<text x="923" y="247" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#6654B8" text-anchor="start">Authority</text>
+<text x="923" y="273" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">No submission / write</text>
+<line x1="1012" y1="192" x2="1012" y2="214" stroke="#007F73" stroke-width="2"/>
+<polygon points="1012.0,214.0 1006.7,203.2 1017.3,203.2" fill="#007F73"/>
+<text x="1012" y="326" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#536C7B" text-anchor="middle">not reached</text>
+<rect x="38" y="370" width="524" height="172" rx="12" fill="#F3F7F8" stroke="#CAD8DD" stroke-width="1.5"/>
+<text x="58" y="405" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#142B3B" text-anchor="start">Structural error record</text>
+<text x="58" y="440" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#536C7B" text-anchor="start">checkpoint = calculation</text>
+<text x="58" y="471" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#536C7B" text-anchor="start">code = numeric_difference</text>
+<text x="58" y="502" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="400" fill="#536C7B" text-anchor="start">fingerprint = hash(stage, code)[:16]</text>
+<rect x="588" y="370" width="574" height="172" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="610" y="405" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#007F73" text-anchor="start">Group failures; fix one cause</text>
+<circle cx="625" cy="438" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="647" cy="438" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="669" cy="438" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="691" cy="438" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="713" cy="438" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="735" cy="438" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="757" cy="438" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="779" cy="438" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="801" cy="438" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="625" cy="460" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="647" cy="460" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="669" cy="460" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="691" cy="460" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="713" cy="460" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="735" cy="460" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="757" cy="460" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="779" cy="460" r="6" fill="#B43D48" stroke="none"/>
+<circle cx="801" cy="460" r="6" fill="#B43D48" stroke="none"/>
+<line x1="835" y1="452" x2="885" y2="452" stroke="#007F73" stroke-width="2"/>
+<polygon points="885.0,452.0 874.2,457.3 874.2,446.7" fill="#007F73"/>
+<rect x="895" y="424" width="245" height="67" rx="12" fill="#FFFFFF" stroke="#007F73" stroke-width="1.5"/>
+<text x="1017" y="452" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#007F73" text-anchor="middle">1 error family</text>
+<text x="1017" y="474" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="middle">illustrative grouping</text>
+<line x1="38" y1="573" x2="1162" y2="573" stroke="#CAD8DD" stroke-width="1"/>
+<text x="38" y="595" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">Adapted from the checkpointing and fingerprint approach in Anthropic (2026c).</text>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "baseline_tests": 100,
+  "baseline_passed": 100,
+  "new_tests": 21,
+  "new_passed": 21,
+  "total": 121,
+  "failures": 0,
+  "six_domain_release_rollback": "passed",
+  "browser_component_bridge": "passed",
+  "scope": "synthetic fixtures; no live model"
+}

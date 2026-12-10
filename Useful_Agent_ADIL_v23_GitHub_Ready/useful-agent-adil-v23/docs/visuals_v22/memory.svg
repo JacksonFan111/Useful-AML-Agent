@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect width="1200" height="610" fill="white"/>
+<text x="38" y="40" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#142B3B" text-anchor="start">Memory is a hierarchy, not a bigger prompt</text>
+<text x="38" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#536C7B" text-anchor="start">Capture broadly; promote selectively. Raw evidence and reviewed advice are not equivalent.</text>
+<line x1="38" y1="88" x2="1162" y2="88" stroke="#CAD8DD" stroke-width="1"/>
+<rect x="38" y="448" width="720" height="92" rx="12" fill="#F3F7F8" stroke="#536C7B" stroke-width="1.5"/>
+<text x="55" y="481" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#536C7B" text-anchor="start">01  SOURCE RECORDS</text>
+<text x="55" y="509" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#142B3B" text-anchor="start">Native learning record · run · feedback · source hash</text>
+<rect x="94" y="334" width="664" height="92" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="111" y="367" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">02  IMMUTABLE NOTES</text>
+<text x="111" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#142B3B" text-anchor="start">One content-addressed note per accepted source claim or feedback</text>
+<rect x="150" y="220" width="608" height="92" rx="12" fill="#F1EEFA" stroke="#6654B8" stroke-width="1.5"/>
+<text x="167" y="253" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#6654B8" text-anchor="start">03  DERIVED ACTIVE INDEX</text>
+<text x="167" y="281" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#142B3B" text-anchor="start">Reviewed membership; reconstructed from changesets</text>
+<rect x="206" y="106" width="552" height="92" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="223" y="139" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">04  BOUNDED TASK CONTEXT</text>
+<text x="223" y="167" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#142B3B" text-anchor="start">Keyword selection · deduplication · 4,000-character cap</text>
+<line x1="405" y1="447" x2="405" y2="428" stroke="#007F73" stroke-width="2"/>
+<polygon points="405.0,428.0 410.3,438.8 399.7,438.8" fill="#007F73"/>
+<line x1="405" y1="333" x2="405" y2="314" stroke="#007F73" stroke-width="2"/>
+<polygon points="405.0,314.0 410.3,324.8 399.7,324.8" fill="#007F73"/>
+<line x1="405" y1="219" x2="405" y2="200" stroke="#007F73" stroke-width="2"/>
+<polygon points="405.0,200.0 410.3,210.8 399.7,210.8" fill="#007F73"/>
+<rect x="794" y="111" width="368" height="116" rx="12" fill="#FFF0D9" stroke="#A65E13" stroke-width="1.5"/>
+<text x="808" y="141" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#A65E13" text-anchor="start">Promotion is explicit</text>
+<text x="808" y="167" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Reviewer token + rationale</text>
+<text x="808" y="190" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Frozen runtime gate</text>
+<text x="808" y="213" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">No automatic publication</text>
+<rect x="794" y="253" width="368" height="116" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="808" y="283" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Source checks on reuse</text>
+<text x="808" y="309" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Reference exists</text>
+<text x="808" y="332" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Source record digest matches</text>
+<text x="808" y="355" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Changed sources fail closed</text>
+<rect x="794" y="395" width="368" height="145" rx="12" fill="#F1EEFA" stroke="#6654B8" stroke-width="1.5"/>
+<text x="808" y="425" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#6654B8" text-anchor="start">Authority is labelled</text>
+<text x="808" y="451" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Knowledge: advisory, not policy</text>
+<text x="808" y="474" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Experience: feedback, not fact</text>
+<text x="808" y="497" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Unreviewed notes stay excluded</text>
+<text x="808" y="520" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Live injection is opt-in</text>
+<line x1="758" y1="266" x2="790" y2="302" stroke="#007F73" stroke-width="2"/>
+<polygon points="790.0,302.0 778.9,297.5 786.8,290.4" fill="#007F73"/>
+<line x1="758" y1="152" x2="790" y2="165" stroke="#A65E13" stroke-width="2"/>
+<polygon points="790.0,165.0 778.0,165.9 782.0,156.0" fill="#A65E13"/>
+<line x1="38" y1="573" x2="1162" y2="573" stroke="#CAD8DD" stroke-width="1"/>
+<text x="38" y="595" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">Original hierarchy, informed by transcript / notes / representations / injected context in Anthropic (2026b).</text>
+</svg>

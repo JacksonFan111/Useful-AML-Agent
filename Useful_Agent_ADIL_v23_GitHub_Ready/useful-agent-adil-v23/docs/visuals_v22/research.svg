@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect width="1200" height="610" fill="white"/>
+<text x="38" y="40" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#142B3B" text-anchor="start">Three source observations — why this release exists</text>
+<text x="38" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#536C7B" text-anchor="start">Anthropic-reported figures, not ADIL measurements. Different tasks, denominators and conditions.</text>
+<line x1="38" y1="88" x2="1162" y2="88" stroke="#CAD8DD" stroke-width="1"/>
+<rect x="38" y="114" width="354" height="414" rx="12" fill="#F3F7F8" stroke="#CAD8DD" stroke-width="1.5"/>
+<text x="55" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#142B3B" text-anchor="start">Verification gap</text>
+<text x="55" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536C7B" text-anchor="start">Messages API / April 2026</text>
+<rect x="423" y="114" width="354" height="414" rx="12" fill="#F3F7F8" stroke="#CAD8DD" stroke-width="1.5"/>
+<text x="440" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#142B3B" text-anchor="start">Memory effect</text>
+<text x="440" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536C7B" text-anchor="start">CL-Bench database task</text>
+<rect x="808" y="114" width="354" height="414" rx="12" fill="#F3F7F8" stroke="#CAD8DD" stroke-width="1.5"/>
+<text x="825" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#142B3B" text-anchor="start">Change velocity</text>
+<text x="825" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#536C7B" text-anchor="start">Monorepo merges per day</text>
+<rect x="93" y="219.5" width="94" height="220.5" rx="4" fill="#007F73" stroke="#007F73" stroke-width="1.5"/>
+<text x="140" y="209.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#007F73" text-anchor="middle">~98%</text>
+<text x="140" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="middle">Test pass</text>
+<rect x="239" y="383.75" width="94" height="56.25" rx="4" fill="#A65E13" stroke="#A65E13" stroke-width="1.5"/>
+<text x="286" y="373.75" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#A65E13" text-anchor="middle">~25%</text>
+<text x="286" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="middle">Production inputs</text>
+<rect x="478" y="292.625" width="94" height="147.375" rx="4" fill="#536C7B" stroke="#536C7B" stroke-width="1.5"/>
+<text x="525" y="282.625" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#536C7B" text-anchor="middle">0.655</text>
+<text x="525" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="middle">Stateless</text>
+<rect x="624" y="251.45000000000002" width="94" height="188.54999999999998" rx="4" fill="#007F73" stroke="#007F73" stroke-width="1.5"/>
+<text x="671" y="241.45000000000002" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#007F73" text-anchor="middle">0.838</text>
+<text x="671" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="middle">Memory</text>
+<rect x="863" y="421.25" width="94" height="18.75" rx="4" fill="#536C7B" stroke="#536C7B" stroke-width="1.5"/>
+<text x="910" y="411.25" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#536C7B" text-anchor="middle">2,500</text>
+<text x="910" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="middle">May 2026</text>
+<rect x="1009" y="215.0" width="94" height="225.0" rx="4" fill="#007F73" stroke="#007F73" stroke-width="1.5"/>
+<text x="1056" y="205.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#007F73" text-anchor="middle">30,000+</text>
+<text x="1056" y="463" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="middle">Sep 2026</text>
+<text x="55" y="504" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">Tests missed real traffic patterns.</text>
+<text x="440" y="504" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">Opus 5.5; mean reward.</text>
+<text x="825" y="504" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">Reported approximate values.</text>
+<line x1="38" y1="573" x2="1162" y2="573" stroke="#CAD8DD" stroke-width="1"/>
+<text x="38" y="595" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">Sources: Anthropic (2026c), figures 4–6; Anthropic (2026b), CL-Bench chart; Anthropic (2026a), merge-volume chart.</text>
+</svg>

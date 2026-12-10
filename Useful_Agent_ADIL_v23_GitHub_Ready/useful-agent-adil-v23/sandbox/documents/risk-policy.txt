@@ -1,0 +1,4 @@
+Synthetic Enterprise Risk policy.
+The term control test record means control test evidence.
+The term assurance worksheet means control test evidence.
+The control test evidence requires human review.

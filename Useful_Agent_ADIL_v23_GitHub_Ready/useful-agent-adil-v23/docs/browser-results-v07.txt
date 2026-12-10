@@ -1,0 +1,1 @@
+Guided browser: 6 domains, cited evidence, feedback, custom input, validation, narrow viewport passed; transport=bridge

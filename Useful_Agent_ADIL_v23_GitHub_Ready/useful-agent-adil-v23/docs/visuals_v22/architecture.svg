@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect width="1200" height="610" fill="white"/>
+<text x="38" y="40" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#142B3B" text-anchor="start">Useful Agent / ADIL — three coupled planes</text>
+<text x="38" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#536C7B" text-anchor="start">Model-driven proposals; deterministic execution; versioned learning. Solid arrows: implemented local path.</text>
+<line x1="38" y1="88" x2="1162" y2="88" stroke="#CAD8DD" stroke-width="1"/>
+<rect x="38" y="112" width="1124" height="135" rx="12" fill="#F3F7F8" stroke="#CAD8DD" stroke-width="1.5"/>
+<text x="55" y="137" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#536C7B" text-anchor="start">01  EVIDENCE &amp; COGNITION</text>
+<rect x="56" y="149" width="244" height="85" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="70" y="179" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Sources</text>
+<text x="70" y="205" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">PDF / XLSX</text>
+<text x="70" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Human feedback</text>
+<rect x="338" y="149" width="244" height="85" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="352" y="179" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Learning records</text>
+<text x="352" y="205" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Cited draft claims</text>
+<text x="352" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Run observations</text>
+<rect x="620" y="149" width="244" height="85" rx="12" fill="#F1EEFA" stroke="#6654B8" stroke-width="1.5"/>
+<text x="634" y="179" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#6654B8" text-anchor="start">Model adapter</text>
+<text x="634" y="205" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Optional live Claude</text>
+<text x="634" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Structured proposal</text>
+<rect x="902" y="149" width="244" height="85" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="916" y="179" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Application contract</text>
+<text x="916" y="205" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Typed measures</text>
+<text x="916" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Declared inputs</text>
+<line x1="301" y1="192" x2="334" y2="192" stroke="#536C7B" stroke-width="2"/>
+<polygon points="334.0,192.0 323.2,197.3 323.2,186.7" fill="#536C7B"/>
+<line x1="583" y1="192" x2="616" y2="192" stroke="#536C7B" stroke-width="2"/>
+<polygon points="616.0,192.0 605.2,197.3 605.2,186.7" fill="#536C7B"/>
+<line x1="865" y1="192" x2="898" y2="192" stroke="#536C7B" stroke-width="2"/>
+<polygon points="898.0,192.0 887.2,197.3 887.2,186.7" fill="#536C7B"/>
+<rect x="38" y="266" width="1124" height="137" rx="12" fill="#F3F7F8" stroke="#CAD8DD" stroke-width="1.5"/>
+<text x="55" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#536C7B" text-anchor="start">02  EXECUTION &amp; VERIFICATION</text>
+<rect x="56" y="303" width="244" height="86" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="70" y="333" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Typed facts</text>
+<text x="70" y="359" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Period / unit</text>
+<text x="70" y="382" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Provenance</text>
+<rect x="338" y="303" width="244" height="86" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="352" y="333" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Native runtime</text>
+<text x="352" y="359" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">SUM / SNAPSHOT</text>
+<text x="352" y="382" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">DIFFERENCE</text>
+<rect x="620" y="303" width="244" height="86" rx="12" fill="#F1EEFA" stroke="#6654B8" stroke-width="1.5"/>
+<text x="634" y="333" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#6654B8" text-anchor="start">Frozen oracle</text>
+<text x="634" y="359" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Behavior checkpoints</text>
+<text x="634" y="382" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Mismatch groups</text>
+<rect x="902" y="303" width="244" height="86" rx="12" fill="#FFF0D9" stroke="#A65E13" stroke-width="1.5"/>
+<text x="916" y="333" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#A65E13" text-anchor="start">Review boundary</text>
+<text x="916" y="359" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Draft results only</text>
+<text x="916" y="382" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">No external writes</text>
+<line x1="301" y1="347" x2="334" y2="347" stroke="#536C7B" stroke-width="2"/>
+<polygon points="334.0,347.0 323.2,352.3 323.2,341.7" fill="#536C7B"/>
+<line x1="583" y1="347" x2="616" y2="347" stroke="#536C7B" stroke-width="2"/>
+<polygon points="616.0,347.0 605.2,352.3 605.2,341.7" fill="#536C7B"/>
+<line x1="865" y1="347" x2="898" y2="347" stroke="#536C7B" stroke-width="2"/>
+<polygon points="898.0,347.0 887.2,352.3 887.2,341.7" fill="#536C7B"/>
+<rect x="38" y="422" width="1124" height="126" rx="12" fill="#F3F7F8" stroke="#CAD8DD" stroke-width="1.5"/>
+<text x="55" y="447" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#536C7B" text-anchor="start">03  DURABLE LEARNING &amp; CHANGE CONTROL</text>
+<rect x="56" y="460" width="244" height="75" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="70" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Episode</text>
+<text x="70" y="516" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Source record ID</text>
+<rect x="338" y="460" width="244" height="75" rx="12" fill="#E7F4F0" stroke="#007F73" stroke-width="1.5"/>
+<text x="352" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#007F73" text-anchor="start">Consolidation</text>
+<text x="352" y="516" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Immutable note</text>
+<rect x="620" y="460" width="244" height="75" rx="12" fill="#FFF0D9" stroke="#A65E13" stroke-width="1.5"/>
+<text x="634" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#A65E13" text-anchor="start">Reviewed changeset</text>
+<text x="634" y="516" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">Expected head + delta</text>
+<rect x="902" y="460" width="244" height="75" rx="12" fill="#F1EEFA" stroke="#6654B8" stroke-width="1.5"/>
+<text x="916" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#6654B8" text-anchor="start">Scoped context</text>
+<text x="916" y="516" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#142B3B" text-anchor="start">≤ 4,000 characters</text>
+<line x1="301" y1="499" x2="334" y2="499" stroke="#536C7B" stroke-width="2"/>
+<polygon points="334.0,499.0 323.2,504.3 323.2,493.7" fill="#536C7B"/>
+<line x1="583" y1="499" x2="616" y2="499" stroke="#536C7B" stroke-width="2"/>
+<polygon points="616.0,499.0 605.2,504.3 605.2,493.7" fill="#536C7B"/>
+<line x1="865" y1="499" x2="898" y2="499" stroke="#536C7B" stroke-width="2"/>
+<polygon points="898.0,499.0 887.2,504.3 887.2,493.7" fill="#536C7B"/>
+<path d="M 1024 460 V 411 H 742 V 249" fill="none" stroke="#6654B8" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="742" y1="259" x2="742" y2="237" stroke="#6654B8" stroke-width="2" stroke-dasharray="6 5"/>
+<polygon points="742.0,237.0 747.3,247.8 736.7,247.8" fill="#6654B8"/>
+<line x1="38" y1="573" x2="1162" y2="573" stroke="#CAD8DD" stroke-width="1"/>
+<text x="38" y="595" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">Architecture adapted from Anthropic (2026a–c); optional model path contract-tested, not live-tested.</text>
+</svg>

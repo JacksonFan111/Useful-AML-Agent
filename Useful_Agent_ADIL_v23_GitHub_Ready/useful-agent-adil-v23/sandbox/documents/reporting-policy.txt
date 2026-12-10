@@ -1,0 +1,4 @@
+Synthetic Regulatory Reporting policy.
+The term reconciliation sheet means reconciliation sign-off.
+The term filing control report means reconciliation sign-off.
+The reconciliation sign-off requires human review.

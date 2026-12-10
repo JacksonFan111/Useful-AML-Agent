@@ -1,0 +1,4 @@
+Fictional AML glossary for ADIL demonstration. Not a real AML policy.
+The term UBO certificate means beneficial ownership record.
+The term demo evidence label means beneficial ownership record.
+The beneficial ownership record requires human review.

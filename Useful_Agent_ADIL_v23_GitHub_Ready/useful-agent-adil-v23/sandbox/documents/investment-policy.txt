@@ -1,0 +1,4 @@
+Synthetic Investment Operations policy.
+The term settlement advice means settlement confirmation.
+The term trade completion notice means settlement confirmation.
+The settlement confirmation requires human review.

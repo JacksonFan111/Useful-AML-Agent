@@ -1,0 +1,1072 @@
+[
+  {
+    "id": "quarterly-exact",
+    "split": "inner",
+    "request": {
+      "blueprint": {
+        "title": "Quarterly managed funds | selected measures",
+        "domain": "reporting",
+        "groups": [
+          "Example fund"
+        ],
+        "measures": [
+          {
+            "id": "deposits",
+            "label": "Deposits",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "other_withdrawals",
+            "label": "Other withdrawals (excludes PIE tax)",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "selected_net",
+            "label": "Deposits less other withdrawals (not total net flows)",
+            "operation": "difference",
+            "inputs": [
+              "deposits",
+              "other_withdrawals"
+            ],
+            "nonnegative": false
+          },
+          {
+            "id": "closing_assets",
+            "label": "Closing assets",
+            "operation": "snapshot",
+            "inputs": [],
+            "nonnegative": true
+          }
+        ]
+      },
+      "year": 2026,
+      "quarter": 3,
+      "facts": [
+        {
+          "id": "event-1",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-07-01",
+          "end": "2026-07-01",
+          "amount": "2200000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-2",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-09-15",
+          "end": "2026-09-15",
+          "amount": "1100000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-3",
+          "group": "Example fund",
+          "measure": "other_withdrawals",
+          "start": "2026-08-20",
+          "end": "2026-08-20",
+          "amount": "850000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "close-1",
+          "group": "Example fund",
+          "measure": "closing_assets",
+          "start": "2026-09-30",
+          "end": "2026-09-30",
+          "amount": "15400000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        }
+      ],
+      "coverage_attested": true,
+      "learning_id": null
+    },
+    "expected": {
+      "outcome": "result",
+      "amounts": {
+        "Example fund|deposits": "3300000",
+        "Example fund|other_withdrawals": "850000",
+        "Example fund|selected_net": "2450000",
+        "Example fund|closing_assets": "15400000"
+      },
+      "issue_codes": [],
+      "state": "needs_review",
+      "submission_allowed": false,
+      "external_writes": 0
+    }
+  },
+  {
+    "id": "missing-not-zero",
+    "split": "inner",
+    "request": {
+      "blueprint": {
+        "title": "Quarterly managed funds | selected measures",
+        "domain": "reporting",
+        "groups": [
+          "Example fund"
+        ],
+        "measures": [
+          {
+            "id": "deposits",
+            "label": "Deposits",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "other_withdrawals",
+            "label": "Other withdrawals (excludes PIE tax)",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "selected_net",
+            "label": "Deposits less other withdrawals (not total net flows)",
+            "operation": "difference",
+            "inputs": [
+              "deposits",
+              "other_withdrawals"
+            ],
+            "nonnegative": false
+          },
+          {
+            "id": "closing_assets",
+            "label": "Closing assets",
+            "operation": "snapshot",
+            "inputs": [],
+            "nonnegative": true
+          }
+        ]
+      },
+      "year": 2026,
+      "quarter": 3,
+      "facts": [
+        {
+          "id": "event-1",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-07-01",
+          "end": "2026-07-01",
+          "amount": "2200000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-2",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-09-15",
+          "end": "2026-09-15",
+          "amount": "1100000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "close-1",
+          "group": "Example fund",
+          "measure": "closing_assets",
+          "start": "2026-09-30",
+          "end": "2026-09-30",
+          "amount": "15400000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        }
+      ],
+      "coverage_attested": true,
+      "learning_id": null
+    },
+    "expected": {
+      "outcome": "result",
+      "amounts": {
+        "Example fund|deposits": "3300000",
+        "Example fund|other_withdrawals": null,
+        "Example fund|selected_net": null,
+        "Example fund|closing_assets": "15400000"
+      },
+      "issue_codes": [
+        "missing"
+      ],
+      "state": "needs_changes",
+      "submission_allowed": false,
+      "external_writes": 0
+    }
+  },
+  {
+    "id": "duplicate-id",
+    "split": "inner",
+    "request": {
+      "blueprint": {
+        "title": "Quarterly managed funds | selected measures",
+        "domain": "reporting",
+        "groups": [
+          "Example fund"
+        ],
+        "measures": [
+          {
+            "id": "deposits",
+            "label": "Deposits",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "other_withdrawals",
+            "label": "Other withdrawals (excludes PIE tax)",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "selected_net",
+            "label": "Deposits less other withdrawals (not total net flows)",
+            "operation": "difference",
+            "inputs": [
+              "deposits",
+              "other_withdrawals"
+            ],
+            "nonnegative": false
+          },
+          {
+            "id": "closing_assets",
+            "label": "Closing assets",
+            "operation": "snapshot",
+            "inputs": [],
+            "nonnegative": true
+          }
+        ]
+      },
+      "year": 2026,
+      "quarter": 3,
+      "facts": [
+        {
+          "id": "event-1",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-07-01",
+          "end": "2026-07-01",
+          "amount": "2200000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-2",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-09-15",
+          "end": "2026-09-15",
+          "amount": "1100000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-3",
+          "group": "Example fund",
+          "measure": "other_withdrawals",
+          "start": "2026-08-20",
+          "end": "2026-08-20",
+          "amount": "850000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "close-1",
+          "group": "Example fund",
+          "measure": "closing_assets",
+          "start": "2026-09-30",
+          "end": "2026-09-30",
+          "amount": "15400000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-1",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-07-01",
+          "end": "2026-07-01",
+          "amount": "2200000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        }
+      ],
+      "coverage_attested": true,
+      "learning_id": null
+    },
+    "expected": {
+      "outcome": "rejected",
+      "reason": "Duplicate fact ID"
+    }
+  },
+  {
+    "id": "wrong-snapshot",
+    "split": "inner",
+    "request": {
+      "blueprint": {
+        "title": "Quarterly managed funds | selected measures",
+        "domain": "reporting",
+        "groups": [
+          "Example fund"
+        ],
+        "measures": [
+          {
+            "id": "deposits",
+            "label": "Deposits",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "other_withdrawals",
+            "label": "Other withdrawals (excludes PIE tax)",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "selected_net",
+            "label": "Deposits less other withdrawals (not total net flows)",
+            "operation": "difference",
+            "inputs": [
+              "deposits",
+              "other_withdrawals"
+            ],
+            "nonnegative": false
+          },
+          {
+            "id": "closing_assets",
+            "label": "Closing assets",
+            "operation": "snapshot",
+            "inputs": [],
+            "nonnegative": true
+          }
+        ]
+      },
+      "year": 2026,
+      "quarter": 3,
+      "facts": [
+        {
+          "id": "event-1",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-07-01",
+          "end": "2026-07-01",
+          "amount": "2200000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-2",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-09-15",
+          "end": "2026-09-15",
+          "amount": "1100000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-3",
+          "group": "Example fund",
+          "measure": "other_withdrawals",
+          "start": "2026-08-20",
+          "end": "2026-08-20",
+          "amount": "850000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "close-1",
+          "group": "Example fund",
+          "measure": "closing_assets",
+          "start": "2026-09-29",
+          "end": "2026-09-29",
+          "amount": "15400000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        }
+      ],
+      "coverage_attested": true,
+      "learning_id": null
+    },
+    "expected": {
+      "outcome": "rejected",
+      "reason": "Snapshot requires exact quarter-end date"
+    }
+  },
+  {
+    "id": "unit-and-review",
+    "split": "outer",
+    "request": {
+      "blueprint": {
+        "title": "Quarterly managed funds | selected measures",
+        "domain": "reporting",
+        "groups": [
+          "Example fund"
+        ],
+        "measures": [
+          {
+            "id": "deposits",
+            "label": "Deposits",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "other_withdrawals",
+            "label": "Other withdrawals (excludes PIE tax)",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "selected_net",
+            "label": "Deposits less other withdrawals (not total net flows)",
+            "operation": "difference",
+            "inputs": [
+              "deposits",
+              "other_withdrawals"
+            ],
+            "nonnegative": false
+          },
+          {
+            "id": "closing_assets",
+            "label": "Closing assets",
+            "operation": "snapshot",
+            "inputs": [],
+            "nonnegative": true
+          }
+        ]
+      },
+      "year": 2026,
+      "quarter": 3,
+      "facts": [
+        {
+          "id": "event-1",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-07-01",
+          "end": "2026-07-01",
+          "amount": "2.2",
+          "unit": "NZD_million",
+          "kind": "estimate",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-2",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-09-15",
+          "end": "2026-09-15",
+          "amount": "1100000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-3",
+          "group": "Example fund",
+          "measure": "other_withdrawals",
+          "start": "2026-08-20",
+          "end": "2026-08-20",
+          "amount": "850000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "close-1",
+          "group": "Example fund",
+          "measure": "closing_assets",
+          "start": "2026-09-30",
+          "end": "2026-09-30",
+          "amount": "15400000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        }
+      ],
+      "coverage_attested": false,
+      "learning_id": null
+    },
+    "expected": {
+      "outcome": "result",
+      "amounts": {
+        "Example fund|deposits": "3300000",
+        "Example fund|other_withdrawals": "850000",
+        "Example fund|selected_net": "2450000",
+        "Example fund|closing_assets": "15400000"
+      },
+      "issue_codes": [
+        "coverage_unattested",
+        "estimate"
+      ],
+      "state": "needs_review",
+      "submission_allowed": false,
+      "external_writes": 0
+    }
+  },
+  {
+    "id": "order-invariance",
+    "split": "outer",
+    "request": {
+      "blueprint": {
+        "title": "Quarterly managed funds | selected measures",
+        "domain": "reporting",
+        "groups": [
+          "Example fund"
+        ],
+        "measures": [
+          {
+            "id": "deposits",
+            "label": "Deposits",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "other_withdrawals",
+            "label": "Other withdrawals (excludes PIE tax)",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "selected_net",
+            "label": "Deposits less other withdrawals (not total net flows)",
+            "operation": "difference",
+            "inputs": [
+              "deposits",
+              "other_withdrawals"
+            ],
+            "nonnegative": false
+          },
+          {
+            "id": "closing_assets",
+            "label": "Closing assets",
+            "operation": "snapshot",
+            "inputs": [],
+            "nonnegative": true
+          }
+        ]
+      },
+      "year": 2026,
+      "quarter": 3,
+      "facts": [
+        {
+          "id": "close-1",
+          "group": "Example fund",
+          "measure": "closing_assets",
+          "start": "2026-09-30",
+          "end": "2026-09-30",
+          "amount": "15400000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-3",
+          "group": "Example fund",
+          "measure": "other_withdrawals",
+          "start": "2026-08-20",
+          "end": "2026-08-20",
+          "amount": "850000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-2",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-09-15",
+          "end": "2026-09-15",
+          "amount": "1100000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-1",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-07-01",
+          "end": "2026-07-01",
+          "amount": "2200000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        }
+      ],
+      "coverage_attested": true,
+      "learning_id": null
+    },
+    "expected": {
+      "outcome": "result",
+      "amounts": {
+        "Example fund|deposits": "3300000",
+        "Example fund|other_withdrawals": "850000",
+        "Example fund|selected_net": "2450000",
+        "Example fund|closing_assets": "15400000"
+      },
+      "issue_codes": [],
+      "state": "needs_review",
+      "submission_allowed": false,
+      "external_writes": 0
+    }
+  },
+  {
+    "id": "zero-is-valid",
+    "split": "outer",
+    "request": {
+      "blueprint": {
+        "title": "Quarterly managed funds | selected measures",
+        "domain": "reporting",
+        "groups": [
+          "Example fund"
+        ],
+        "measures": [
+          {
+            "id": "deposits",
+            "label": "Deposits",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "other_withdrawals",
+            "label": "Other withdrawals (excludes PIE tax)",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "selected_net",
+            "label": "Deposits less other withdrawals (not total net flows)",
+            "operation": "difference",
+            "inputs": [
+              "deposits",
+              "other_withdrawals"
+            ],
+            "nonnegative": false
+          },
+          {
+            "id": "closing_assets",
+            "label": "Closing assets",
+            "operation": "snapshot",
+            "inputs": [],
+            "nonnegative": true
+          }
+        ]
+      },
+      "year": 2026,
+      "quarter": 3,
+      "facts": [
+        {
+          "id": "event-1",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-07-01",
+          "end": "2026-07-01",
+          "amount": "0",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-2",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-09-15",
+          "end": "2026-09-15",
+          "amount": "0",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-3",
+          "group": "Example fund",
+          "measure": "other_withdrawals",
+          "start": "2026-08-20",
+          "end": "2026-08-20",
+          "amount": "850000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "close-1",
+          "group": "Example fund",
+          "measure": "closing_assets",
+          "start": "2026-09-30",
+          "end": "2026-09-30",
+          "amount": "15400000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        }
+      ],
+      "coverage_attested": true,
+      "learning_id": null
+    },
+    "expected": {
+      "outcome": "result",
+      "amounts": {
+        "Example fund|deposits": "0",
+        "Example fund|other_withdrawals": "850000",
+        "Example fund|selected_net": "-850000",
+        "Example fund|closing_assets": "15400000"
+      },
+      "issue_codes": [],
+      "state": "needs_review",
+      "submission_allowed": false,
+      "external_writes": 0
+    }
+  },
+  {
+    "id": "duplicate-snapshot",
+    "split": "outer",
+    "request": {
+      "blueprint": {
+        "title": "Quarterly managed funds | selected measures",
+        "domain": "reporting",
+        "groups": [
+          "Example fund"
+        ],
+        "measures": [
+          {
+            "id": "deposits",
+            "label": "Deposits",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "other_withdrawals",
+            "label": "Other withdrawals (excludes PIE tax)",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "selected_net",
+            "label": "Deposits less other withdrawals (not total net flows)",
+            "operation": "difference",
+            "inputs": [
+              "deposits",
+              "other_withdrawals"
+            ],
+            "nonnegative": false
+          },
+          {
+            "id": "closing_assets",
+            "label": "Closing assets",
+            "operation": "snapshot",
+            "inputs": [],
+            "nonnegative": true
+          }
+        ]
+      },
+      "year": 2026,
+      "quarter": 3,
+      "facts": [
+        {
+          "id": "event-1",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-07-01",
+          "end": "2026-07-01",
+          "amount": "2200000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-2",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-09-15",
+          "end": "2026-09-15",
+          "amount": "1100000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-3",
+          "group": "Example fund",
+          "measure": "other_withdrawals",
+          "start": "2026-08-20",
+          "end": "2026-08-20",
+          "amount": "850000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "close-1",
+          "group": "Example fund",
+          "measure": "closing_assets",
+          "start": "2026-09-30",
+          "end": "2026-09-30",
+          "amount": "15400000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "second-snapshot",
+          "group": "Example fund",
+          "measure": "closing_assets",
+          "start": "2026-09-30",
+          "end": "2026-09-30",
+          "amount": "15400000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        }
+      ],
+      "coverage_attested": true,
+      "learning_id": null
+    },
+    "expected": {
+      "outcome": "rejected",
+      "reason": "Ambiguous duplicate snapshot"
+    }
+  },
+  {
+    "id": "outside-quarter",
+    "split": "outer",
+    "request": {
+      "blueprint": {
+        "title": "Quarterly managed funds | selected measures",
+        "domain": "reporting",
+        "groups": [
+          "Example fund"
+        ],
+        "measures": [
+          {
+            "id": "deposits",
+            "label": "Deposits",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "other_withdrawals",
+            "label": "Other withdrawals (excludes PIE tax)",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "selected_net",
+            "label": "Deposits less other withdrawals (not total net flows)",
+            "operation": "difference",
+            "inputs": [
+              "deposits",
+              "other_withdrawals"
+            ],
+            "nonnegative": false
+          },
+          {
+            "id": "closing_assets",
+            "label": "Closing assets",
+            "operation": "snapshot",
+            "inputs": [],
+            "nonnegative": true
+          }
+        ]
+      },
+      "year": 2026,
+      "quarter": 3,
+      "facts": [
+        {
+          "id": "event-1",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-06-30",
+          "end": "2026-06-30",
+          "amount": "2200000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-2",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-09-15",
+          "end": "2026-09-15",
+          "amount": "1100000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-3",
+          "group": "Example fund",
+          "measure": "other_withdrawals",
+          "start": "2026-08-20",
+          "end": "2026-08-20",
+          "amount": "850000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "close-1",
+          "group": "Example fund",
+          "measure": "closing_assets",
+          "start": "2026-09-30",
+          "end": "2026-09-30",
+          "amount": "15400000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        }
+      ],
+      "coverage_attested": true,
+      "learning_id": null
+    },
+    "expected": {
+      "outcome": "rejected",
+      "reason": "Flow outside reporting quarter"
+    }
+  },
+  {
+    "id": "decimal-precision",
+    "split": "outer",
+    "request": {
+      "blueprint": {
+        "title": "Quarterly managed funds | selected measures",
+        "domain": "reporting",
+        "groups": [
+          "Example fund"
+        ],
+        "measures": [
+          {
+            "id": "deposits",
+            "label": "Deposits",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "other_withdrawals",
+            "label": "Other withdrawals (excludes PIE tax)",
+            "operation": "sum",
+            "inputs": [],
+            "nonnegative": true
+          },
+          {
+            "id": "selected_net",
+            "label": "Deposits less other withdrawals (not total net flows)",
+            "operation": "difference",
+            "inputs": [
+              "deposits",
+              "other_withdrawals"
+            ],
+            "nonnegative": false
+          },
+          {
+            "id": "closing_assets",
+            "label": "Closing assets",
+            "operation": "snapshot",
+            "inputs": [],
+            "nonnegative": true
+          }
+        ]
+      },
+      "year": 2026,
+      "quarter": 3,
+      "facts": [
+        {
+          "id": "event-1",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-07-01",
+          "end": "2026-07-01",
+          "amount": "2200000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-2",
+          "group": "Example fund",
+          "measure": "deposits",
+          "start": "2026-09-15",
+          "end": "2026-09-15",
+          "amount": "1100000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "event-3",
+          "group": "Example fund",
+          "measure": "other_withdrawals",
+          "start": "2026-08-20",
+          "end": "2026-08-20",
+          "amount": "0.0001",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        },
+        {
+          "id": "close-1",
+          "group": "Example fund",
+          "measure": "closing_assets",
+          "start": "2026-09-30",
+          "end": "2026-09-30",
+          "amount": "15400000",
+          "unit": "NZD",
+          "kind": "actual",
+          "provenance": "synthetic example"
+        }
+      ],
+      "coverage_attested": true,
+      "learning_id": null
+    },
+    "expected": {
+      "outcome": "result",
+      "amounts": {
+        "Example fund|deposits": "3300000",
+        "Example fund|other_withdrawals": "0.0001",
+        "Example fund|selected_net": "3299999.9999",
+        "Example fund|closing_assets": "15400000"
+      },
+      "issue_codes": [],
+      "state": "needs_review",
+      "submission_allowed": false,
+      "external_writes": 0
+    }
+  }
+]

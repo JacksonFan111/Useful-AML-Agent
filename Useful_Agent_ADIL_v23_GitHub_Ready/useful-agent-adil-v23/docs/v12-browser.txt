@@ -1,0 +1,1 @@
+PASS: Chromium real PDF/XLSX upload, comparison, acknowledgement, mobile viewport. Inspect mode only. Transport=bridge

@@ -1,0 +1,65 @@
+{
+  "historical": {
+    "pdf_pages": 18,
+    "xlsx_sheets": 19,
+    "claims_replayed": 10,
+    "citations_verified": 18,
+    "facts": 4,
+    "outputs": 6,
+    "manual_arithmetic_matches": 6,
+    "issues": 6,
+    "elapsed_seconds": 2.217,
+    "source_files_unchanged": true,
+    "private_notes_published": 0
+  },
+  "memory": {
+    "private_drafts": 10,
+    "repeat_new_drafts": 0,
+    "synthetic_context_notes": 1,
+    "synthetic_context_chars": 278,
+    "context_budget": 4000,
+    "stale_http": 409,
+    "changesets": 2,
+    "active_after_withdrawal": 0,
+    "audit_valid": true
+  },
+  "verification": {
+    "clean_passed": 10,
+    "total": 10,
+    "inner": 4,
+    "outer": 6,
+    "faults": {
+      "numeric": {
+        "passed": 4,
+        "total": 10,
+        "fingerprint_groups": 1,
+        "gate": "blocked"
+      },
+      "missing": {
+        "passed": 4,
+        "total": 10,
+        "fingerprint_groups": 1,
+        "gate": "blocked"
+      },
+      "review": {
+        "passed": 4,
+        "total": 10,
+        "fingerprint_groups": 1,
+        "gate": "blocked"
+      },
+      "authority": {
+        "passed": 4,
+        "total": 10,
+        "fingerprint_groups": 1,
+        "gate": "blocked"
+      }
+    },
+    "oracle_sha256": "d6d45c8e034baf57783fd8a0748a068883d80423b9575f7592140ca009e3ff18"
+  },
+  "limitations": [
+    "Prior claims replayed, not newly inferred.",
+    "Synthetic review only; no private claims approved.",
+    "Public oracle is self-authored, not independent expert or production traffic.",
+    "No external model calls or production writes."
+  ]
+}

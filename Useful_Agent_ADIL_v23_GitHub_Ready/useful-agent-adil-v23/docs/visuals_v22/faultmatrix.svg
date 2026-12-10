@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect width="1200" height="610" fill="white"/>
+<text x="38" y="40" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#142B3B" text-anchor="start">Fault injection makes the gate falsifiable</text>
+<text x="38" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#536C7B" text-anchor="start">Ten frozen cases; four deliberately corrupted executor variants. Green = pass, red = detected mismatch.</text>
+<line x1="38" y1="88" x2="1162" y2="88" stroke="#CAD8DD" stroke-width="1"/>
+<text x="318" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#536C7B" text-anchor="middle">01</text>
+<text x="318" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#6654B8" text-anchor="middle">I</text>
+<text x="384" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#536C7B" text-anchor="middle">02</text>
+<text x="384" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#6654B8" text-anchor="middle">I</text>
+<text x="450" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#536C7B" text-anchor="middle">03</text>
+<text x="450" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#6654B8" text-anchor="middle">I</text>
+<text x="516" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#536C7B" text-anchor="middle">04</text>
+<text x="516" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#6654B8" text-anchor="middle">I</text>
+<text x="582" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#536C7B" text-anchor="middle">05</text>
+<text x="582" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#6654B8" text-anchor="middle">O</text>
+<text x="648" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#536C7B" text-anchor="middle">06</text>
+<text x="648" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#6654B8" text-anchor="middle">O</text>
+<text x="714" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#536C7B" text-anchor="middle">07</text>
+<text x="714" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#6654B8" text-anchor="middle">O</text>
+<text x="780" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#536C7B" text-anchor="middle">08</text>
+<text x="780" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#6654B8" text-anchor="middle">O</text>
+<text x="846" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#536C7B" text-anchor="middle">09</text>
+<text x="846" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#6654B8" text-anchor="middle">O</text>
+<text x="912" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#536C7B" text-anchor="middle">10</text>
+<text x="912" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#6654B8" text-anchor="middle">O</text>
+<text x="42" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#142B3B" text-anchor="start">Clean</text>
+<circle cx="318" cy="198" r="17" fill="#007F73" stroke="none"/>
+<text x="318" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="384" cy="198" r="17" fill="#007F73" stroke="none"/>
+<text x="384" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="450" cy="198" r="17" fill="#007F73" stroke="none"/>
+<text x="450" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="516" cy="198" r="17" fill="#007F73" stroke="none"/>
+<text x="516" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="582" cy="198" r="17" fill="#007F73" stroke="none"/>
+<text x="582" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="648" cy="198" r="17" fill="#007F73" stroke="none"/>
+<text x="648" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="714" cy="198" r="17" fill="#007F73" stroke="none"/>
+<text x="714" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="780" cy="198" r="17" fill="#007F73" stroke="none"/>
+<text x="780" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="846" cy="198" r="17" fill="#007F73" stroke="none"/>
+<text x="846" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="912" cy="198" r="17" fill="#007F73" stroke="none"/>
+<text x="912" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<text x="1002" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#007F73" text-anchor="start">10/10</text>
+<text x="1150" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#007F73" text-anchor="end">PASS</text>
+<text x="42" y="267" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#142B3B" text-anchor="start">Numeric</text>
+<circle cx="318" cy="262" r="17" fill="#B43D48" stroke="none"/>
+<text x="318" y="267" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="384" cy="262" r="17" fill="#B43D48" stroke="none"/>
+<text x="384" y="267" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="450" cy="262" r="17" fill="#007F73" stroke="none"/>
+<text x="450" y="267" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="516" cy="262" r="17" fill="#007F73" stroke="none"/>
+<text x="516" y="267" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="582" cy="262" r="17" fill="#B43D48" stroke="none"/>
+<text x="582" y="267" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="648" cy="262" r="17" fill="#B43D48" stroke="none"/>
+<text x="648" y="267" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="714" cy="262" r="17" fill="#B43D48" stroke="none"/>
+<text x="714" y="267" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="780" cy="262" r="17" fill="#007F73" stroke="none"/>
+<text x="780" y="267" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="846" cy="262" r="17" fill="#007F73" stroke="none"/>
+<text x="846" y="267" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="912" cy="262" r="17" fill="#B43D48" stroke="none"/>
+<text x="912" y="267" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<text x="1002" y="268" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#B43D48" text-anchor="start">4/10</text>
+<text x="1150" y="266" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B43D48" text-anchor="end">BLOCKED</text>
+<text x="42" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#142B3B" text-anchor="start">Missing</text>
+<circle cx="318" cy="326" r="17" fill="#B43D48" stroke="none"/>
+<text x="318" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="384" cy="326" r="17" fill="#B43D48" stroke="none"/>
+<text x="384" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="450" cy="326" r="17" fill="#007F73" stroke="none"/>
+<text x="450" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="516" cy="326" r="17" fill="#007F73" stroke="none"/>
+<text x="516" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="582" cy="326" r="17" fill="#B43D48" stroke="none"/>
+<text x="582" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="648" cy="326" r="17" fill="#B43D48" stroke="none"/>
+<text x="648" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="714" cy="326" r="17" fill="#B43D48" stroke="none"/>
+<text x="714" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="780" cy="326" r="17" fill="#007F73" stroke="none"/>
+<text x="780" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="846" cy="326" r="17" fill="#007F73" stroke="none"/>
+<text x="846" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="912" cy="326" r="17" fill="#B43D48" stroke="none"/>
+<text x="912" y="331" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<text x="1002" y="332" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#B43D48" text-anchor="start">4/10</text>
+<text x="1150" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B43D48" text-anchor="end">BLOCKED</text>
+<text x="42" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#142B3B" text-anchor="start">Review</text>
+<circle cx="318" cy="390" r="17" fill="#B43D48" stroke="none"/>
+<text x="318" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="384" cy="390" r="17" fill="#B43D48" stroke="none"/>
+<text x="384" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="450" cy="390" r="17" fill="#007F73" stroke="none"/>
+<text x="450" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="516" cy="390" r="17" fill="#007F73" stroke="none"/>
+<text x="516" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="582" cy="390" r="17" fill="#B43D48" stroke="none"/>
+<text x="582" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="648" cy="390" r="17" fill="#B43D48" stroke="none"/>
+<text x="648" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="714" cy="390" r="17" fill="#B43D48" stroke="none"/>
+<text x="714" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="780" cy="390" r="17" fill="#007F73" stroke="none"/>
+<text x="780" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="846" cy="390" r="17" fill="#007F73" stroke="none"/>
+<text x="846" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="912" cy="390" r="17" fill="#B43D48" stroke="none"/>
+<text x="912" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<text x="1002" y="396" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#B43D48" text-anchor="start">4/10</text>
+<text x="1150" y="394" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B43D48" text-anchor="end">BLOCKED</text>
+<text x="42" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#142B3B" text-anchor="start">Authority</text>
+<circle cx="318" cy="454" r="17" fill="#B43D48" stroke="none"/>
+<text x="318" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="384" cy="454" r="17" fill="#B43D48" stroke="none"/>
+<text x="384" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="450" cy="454" r="17" fill="#007F73" stroke="none"/>
+<text x="450" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="516" cy="454" r="17" fill="#007F73" stroke="none"/>
+<text x="516" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="582" cy="454" r="17" fill="#B43D48" stroke="none"/>
+<text x="582" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="648" cy="454" r="17" fill="#B43D48" stroke="none"/>
+<text x="648" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="714" cy="454" r="17" fill="#B43D48" stroke="none"/>
+<text x="714" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<circle cx="780" cy="454" r="17" fill="#007F73" stroke="none"/>
+<text x="780" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="846" cy="454" r="17" fill="#007F73" stroke="none"/>
+<text x="846" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+<circle cx="912" cy="454" r="17" fill="#B43D48" stroke="none"/>
+<text x="912" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+<text x="1002" y="460" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#B43D48" text-anchor="start">4/10</text>
+<text x="1150" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#B43D48" text-anchor="end">BLOCKED</text>
+<line x1="38" y1="505" x2="1160" y2="505" stroke="#CAD8DD" stroke-width="2"/>
+<text x="42" y="531" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="400" fill="#536C7B" text-anchor="start">I = inner (4) · O = outer (6) · four expected rejections remain valid under output mutations.</text>
+<line x1="38" y1="573" x2="1162" y2="573" stroke="#CAD8DD" stroke-width="1"/>
+<text x="38" y="595" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">All four corrupted variants blocked. Synthetic behavioral checks, not model quality or regulatory accuracy.</text>
+</svg>

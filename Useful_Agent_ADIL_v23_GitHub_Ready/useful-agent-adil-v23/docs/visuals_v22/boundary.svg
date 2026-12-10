@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610">
+<rect width="1200" height="610" fill="white"/>
+<text x="38" y="40" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#142B3B" text-anchor="start">Authority boundary — what the model may and may not do</text>
+<text x="38" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#536C7B" text-anchor="start">The model proposes; typed code executes; an authorised reviewer can publish advisory memory only.</text>
+<line x1="38" y1="88" x2="1162" y2="88" stroke="#CAD8DD" stroke-width="1"/>
+<rect x="38" y="116" width="354" height="344" rx="15" fill="#F1EEFA" stroke="#6654B8" stroke-width="2"/>
+<text x="56" y="150" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#6654B8" text-anchor="start">MODEL / UNTRUSTED</text>
+<circle cx="62" cy="193" r="5" fill="#6654B8" stroke="none"/>
+<text x="80" y="199" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Read permitted context</text>
+<circle cx="62" cy="251" r="5" fill="#6654B8" stroke="none"/>
+<text x="80" y="257" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Suggest structured claims</text>
+<circle cx="62" cy="309" r="5" fill="#6654B8" stroke="none"/>
+<text x="80" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Propose typed application</text>
+<circle cx="62" cy="367" r="5" fill="#6654B8" stroke="none"/>
+<text x="80" y="373" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Return rationale and gaps</text>
+<rect x="423" y="116" width="354" height="344" rx="15" fill="#E7F4F0" stroke="#007F73" stroke-width="2"/>
+<text x="441" y="150" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#007F73" text-anchor="start">RUNTIME / DETERMINISTIC</text>
+<circle cx="447" cy="193" r="5" fill="#007F73" stroke="none"/>
+<text x="465" y="199" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Validate typed data</text>
+<circle cx="447" cy="251" r="5" fill="#007F73" stroke="none"/>
+<text x="465" y="257" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Compute permitted operators</text>
+<circle cx="447" cy="309" r="5" fill="#007F73" stroke="none"/>
+<text x="465" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Verify evidence references</text>
+<circle cx="447" cy="367" r="5" fill="#007F73" stroke="none"/>
+<text x="465" y="373" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Run frozen behavioral checks</text>
+<rect x="808" y="116" width="354" height="344" rx="15" fill="#FFF0D9" stroke="#A65E13" stroke-width="2"/>
+<text x="826" y="150" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#A65E13" text-anchor="start">HUMAN / LOCAL REVIEW</text>
+<circle cx="832" cy="193" r="5" fill="#A65E13" stroke="none"/>
+<text x="850" y="199" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Review source and judgment</text>
+<circle cx="832" cy="251" r="5" fill="#A65E13" stroke="none"/>
+<text x="850" y="257" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Record rationale</text>
+<circle cx="832" cy="309" r="5" fill="#A65E13" stroke="none"/>
+<text x="850" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Publish or withdraw advice</text>
+<circle cx="832" cy="367" r="5" fill="#A65E13" stroke="none"/>
+<text x="850" y="373" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="400" fill="#142B3B" text-anchor="start">Retain accountability</text>
+<line x1="392" y1="278" x2="419" y2="278" stroke="#536C7B" stroke-width="2"/>
+<polygon points="419.0,278.0 408.2,283.3 408.2,272.7" fill="#536C7B"/>
+<line x1="777" y1="278" x2="804" y2="278" stroke="#536C7B" stroke-width="2"/>
+<polygon points="804.0,278.0 793.2,283.3 793.2,272.7" fill="#536C7B"/>
+<rect x="38" y="485" width="1124" height="59" rx="12" fill="#FCEBED" stroke="#B43D48" stroke-width="1.5"/>
+<text x="56" y="519" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="700" fill="#B43D48" text-anchor="start">Never: arbitrary execution, production writes, automatic regulatory submission or policy approval.</text>
+<line x1="38" y1="573" x2="1162" y2="573" stroke="#CAD8DD" stroke-width="1"/>
+<text x="38" y="595" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#536C7B" text-anchor="start">Implemented local restrictions; not enterprise identity, isolation or security certification.</text>
+</svg>

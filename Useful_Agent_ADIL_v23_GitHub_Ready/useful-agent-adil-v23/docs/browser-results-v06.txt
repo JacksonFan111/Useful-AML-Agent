@@ -1,0 +1,1 @@
+Canvas integration: six templates, reconnect, add/delete MCP node, drag, save/reload, execute and inspect; release/rollback and journal inspection passed

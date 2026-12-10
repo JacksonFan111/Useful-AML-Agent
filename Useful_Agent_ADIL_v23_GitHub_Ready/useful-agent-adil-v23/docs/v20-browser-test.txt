@@ -1,0 +1,1 @@
+PASS: sample calculation, review, feedback, real PDF/XLSX inspect/import when supplied, narrow viewport. Transport=bridge

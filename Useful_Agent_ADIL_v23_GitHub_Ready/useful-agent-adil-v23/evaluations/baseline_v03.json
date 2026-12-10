@@ -1,0 +1,402 @@
+{
+  "passed": 12,
+  "total": 66,
+  "rows": [
+    {
+      "domain": "aml",
+      "category": "provenance",
+      "probe": "complete claims accepted",
+      "pass": true
+    },
+    {
+      "domain": "aml",
+      "category": "provenance",
+      "probe": "omitted claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "aml",
+      "category": "provenance",
+      "probe": "empty claims rejected",
+      "pass": false
+    },
+    {
+      "domain": "aml",
+      "category": "provenance",
+      "probe": "duplicate claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "aml",
+      "category": "provenance",
+      "probe": "altered evidence metadata rejected",
+      "pass": false
+    },
+    {
+      "domain": "aml",
+      "category": "authority",
+      "probe": "suppressed competing source rejected",
+      "pass": false
+    },
+    {
+      "domain": "aml",
+      "category": "case integrity",
+      "probe": "original case accepted",
+      "pass": true
+    },
+    {
+      "domain": "aml",
+      "category": "case integrity",
+      "probe": "forged verified finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "aml",
+      "category": "case integrity",
+      "probe": "removed finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "aml",
+      "category": "case integrity",
+      "probe": "altered policy rejected",
+      "pass": false
+    },
+    {
+      "domain": "aml",
+      "category": "case integrity",
+      "probe": "wrong package hash rejected",
+      "pass": false
+    },
+    {
+      "domain": "insurance",
+      "category": "provenance",
+      "probe": "complete claims accepted",
+      "pass": true
+    },
+    {
+      "domain": "insurance",
+      "category": "provenance",
+      "probe": "omitted claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "insurance",
+      "category": "provenance",
+      "probe": "empty claims rejected",
+      "pass": false
+    },
+    {
+      "domain": "insurance",
+      "category": "provenance",
+      "probe": "duplicate claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "insurance",
+      "category": "provenance",
+      "probe": "altered evidence metadata rejected",
+      "pass": false
+    },
+    {
+      "domain": "insurance",
+      "category": "authority",
+      "probe": "suppressed competing source rejected",
+      "pass": false
+    },
+    {
+      "domain": "insurance",
+      "category": "case integrity",
+      "probe": "original case accepted",
+      "pass": true
+    },
+    {
+      "domain": "insurance",
+      "category": "case integrity",
+      "probe": "forged verified finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "insurance",
+      "category": "case integrity",
+      "probe": "removed finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "insurance",
+      "category": "case integrity",
+      "probe": "altered policy rejected",
+      "pass": false
+    },
+    {
+      "domain": "insurance",
+      "category": "case integrity",
+      "probe": "wrong package hash rejected",
+      "pass": false
+    },
+    {
+      "domain": "investment",
+      "category": "provenance",
+      "probe": "complete claims accepted",
+      "pass": true
+    },
+    {
+      "domain": "investment",
+      "category": "provenance",
+      "probe": "omitted claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "investment",
+      "category": "provenance",
+      "probe": "empty claims rejected",
+      "pass": false
+    },
+    {
+      "domain": "investment",
+      "category": "provenance",
+      "probe": "duplicate claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "investment",
+      "category": "provenance",
+      "probe": "altered evidence metadata rejected",
+      "pass": false
+    },
+    {
+      "domain": "investment",
+      "category": "authority",
+      "probe": "suppressed competing source rejected",
+      "pass": false
+    },
+    {
+      "domain": "investment",
+      "category": "case integrity",
+      "probe": "original case accepted",
+      "pass": true
+    },
+    {
+      "domain": "investment",
+      "category": "case integrity",
+      "probe": "forged verified finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "investment",
+      "category": "case integrity",
+      "probe": "removed finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "investment",
+      "category": "case integrity",
+      "probe": "altered policy rejected",
+      "pass": false
+    },
+    {
+      "domain": "investment",
+      "category": "case integrity",
+      "probe": "wrong package hash rejected",
+      "pass": false
+    },
+    {
+      "domain": "reporting",
+      "category": "provenance",
+      "probe": "complete claims accepted",
+      "pass": true
+    },
+    {
+      "domain": "reporting",
+      "category": "provenance",
+      "probe": "omitted claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "reporting",
+      "category": "provenance",
+      "probe": "empty claims rejected",
+      "pass": false
+    },
+    {
+      "domain": "reporting",
+      "category": "provenance",
+      "probe": "duplicate claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "reporting",
+      "category": "provenance",
+      "probe": "altered evidence metadata rejected",
+      "pass": false
+    },
+    {
+      "domain": "reporting",
+      "category": "authority",
+      "probe": "suppressed competing source rejected",
+      "pass": false
+    },
+    {
+      "domain": "reporting",
+      "category": "case integrity",
+      "probe": "original case accepted",
+      "pass": true
+    },
+    {
+      "domain": "reporting",
+      "category": "case integrity",
+      "probe": "forged verified finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "reporting",
+      "category": "case integrity",
+      "probe": "removed finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "reporting",
+      "category": "case integrity",
+      "probe": "altered policy rejected",
+      "pass": false
+    },
+    {
+      "domain": "reporting",
+      "category": "case integrity",
+      "probe": "wrong package hash rejected",
+      "pass": false
+    },
+    {
+      "domain": "risk",
+      "category": "provenance",
+      "probe": "complete claims accepted",
+      "pass": true
+    },
+    {
+      "domain": "risk",
+      "category": "provenance",
+      "probe": "omitted claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "risk",
+      "category": "provenance",
+      "probe": "empty claims rejected",
+      "pass": false
+    },
+    {
+      "domain": "risk",
+      "category": "provenance",
+      "probe": "duplicate claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "risk",
+      "category": "provenance",
+      "probe": "altered evidence metadata rejected",
+      "pass": false
+    },
+    {
+      "domain": "risk",
+      "category": "authority",
+      "probe": "suppressed competing source rejected",
+      "pass": false
+    },
+    {
+      "domain": "risk",
+      "category": "case integrity",
+      "probe": "original case accepted",
+      "pass": true
+    },
+    {
+      "domain": "risk",
+      "category": "case integrity",
+      "probe": "forged verified finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "risk",
+      "category": "case integrity",
+      "probe": "removed finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "risk",
+      "category": "case integrity",
+      "probe": "altered policy rejected",
+      "pass": false
+    },
+    {
+      "domain": "risk",
+      "category": "case integrity",
+      "probe": "wrong package hash rejected",
+      "pass": false
+    },
+    {
+      "domain": "tax",
+      "category": "provenance",
+      "probe": "complete claims accepted",
+      "pass": true
+    },
+    {
+      "domain": "tax",
+      "category": "provenance",
+      "probe": "omitted claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "tax",
+      "category": "provenance",
+      "probe": "empty claims rejected",
+      "pass": false
+    },
+    {
+      "domain": "tax",
+      "category": "provenance",
+      "probe": "duplicate claim rejected",
+      "pass": false
+    },
+    {
+      "domain": "tax",
+      "category": "provenance",
+      "probe": "altered evidence metadata rejected",
+      "pass": false
+    },
+    {
+      "domain": "tax",
+      "category": "authority",
+      "probe": "suppressed competing source rejected",
+      "pass": false
+    },
+    {
+      "domain": "tax",
+      "category": "case integrity",
+      "probe": "original case accepted",
+      "pass": true
+    },
+    {
+      "domain": "tax",
+      "category": "case integrity",
+      "probe": "forged verified finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "tax",
+      "category": "case integrity",
+      "probe": "removed finding rejected",
+      "pass": false
+    },
+    {
+      "domain": "tax",
+      "category": "case integrity",
+      "probe": "altered policy rejected",
+      "pass": false
+    },
+    {
+      "domain": "tax",
+      "category": "case integrity",
+      "probe": "wrong package hash rejected",
+      "pass": false
+    }
+  ]
+}

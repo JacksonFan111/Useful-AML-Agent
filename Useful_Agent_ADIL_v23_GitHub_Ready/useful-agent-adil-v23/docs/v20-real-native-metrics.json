@@ -1,0 +1,28 @@
+{
+  "learn_http": 200,
+  "run_http": 200,
+  "pdf_pages": 18,
+  "xlsx_sheets": 19,
+  "claims_replayed": 10,
+  "citations_verified": 18,
+  "facts_imported": 4,
+  "native_output_rows": 6,
+  "manual_expected_matches": 6,
+  "expected_count": 6,
+  "historical_issues": 6,
+  "originals_unchanged": true,
+  "repeat_idempotent": true,
+  "missing_input_blocked": true,
+  "duplicate_input_blocked": true,
+  "review_and_feedback_http": [
+    200,
+    200
+  ],
+  "submission_allowed": false,
+  "elapsed_seconds": 1.975,
+  "notes": [
+    "One selected historical slice; manual expectations not independent expert labels.",
+    "No Excel formula evaluated. No external live model called.",
+    "Source aggregate data is unverified, not transaction-level records."
+  ]
+}

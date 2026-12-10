@@ -1,0 +1,4 @@
+Synthetic AML / CFT policy.
+The term ownership declaration means beneficial ownership record.
+The term ubo certificate means beneficial ownership record.
+The beneficial ownership record requires human review.

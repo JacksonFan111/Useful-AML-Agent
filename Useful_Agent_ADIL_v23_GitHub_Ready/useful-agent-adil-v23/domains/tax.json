@@ -1,0 +1,46 @@
+{
+  "id": "tax",
+  "name": "Tax & FIF",
+  "owner": "Tax operations",
+  "version": "1.0.0",
+  "taxonomy": [
+    "verified",
+    "unverified",
+    "missing"
+  ],
+  "ontology": [
+    "subject",
+    "evidence",
+    "finding",
+    "control",
+    "review"
+  ],
+  "workflow": "Foreign investment classification",
+  "policy": {
+    "id": "tax.demo.evidence",
+    "description": "Synthetic demonstration only: require an independently verified evidence record before recommending review completion. Not a regulatory rule.",
+    "required_type": "Approved tax classification",
+    "required_field": "classification_verified",
+    "finding": "Tax classification unverified",
+    "action": "Refer asset classification and cost basis to tax owner."
+  },
+  "fixture": {
+    "title": "Foreign investment classification",
+    "evidence": [
+      {
+        "id": "E-001",
+        "type": "Portfolio holdings",
+        "text": "Synthetic source record for Foreign investment classification",
+        "attributes": {}
+      },
+      {
+        "id": "E-002",
+        "type": "Approved tax classification",
+        "text": "Synthetic verification status: not verified",
+        "attributes": {
+          "classification_verified": false
+        }
+      }
+    ]
+  }
+}

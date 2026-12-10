@@ -1,0 +1,206 @@
+[
+  {
+    "domain": "aml",
+    "development_before": {
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "development_after": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "claims": 4,
+    "documents": 2,
+    "status": "succeeded",
+    "nodes": 10,
+    "release": "not_published",
+    "active_pack_unchanged": true
+  },
+  {
+    "domain": "insurance",
+    "development_before": {
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "development_after": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "claims": 4,
+    "documents": 2,
+    "status": "succeeded",
+    "nodes": 10,
+    "release": "not_published",
+    "active_pack_unchanged": true
+  },
+  {
+    "domain": "investment",
+    "development_before": {
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "development_after": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "claims": 4,
+    "documents": 2,
+    "status": "succeeded",
+    "nodes": 10,
+    "release": "not_published",
+    "active_pack_unchanged": true
+  },
+  {
+    "domain": "reporting",
+    "development_before": {
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "development_after": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "claims": 4,
+    "documents": 2,
+    "status": "succeeded",
+    "nodes": 10,
+    "release": "not_published",
+    "active_pack_unchanged": true
+  },
+  {
+    "domain": "risk",
+    "development_before": {
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "development_after": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "claims": 4,
+    "documents": 2,
+    "status": "succeeded",
+    "nodes": 10,
+    "release": "not_published",
+    "active_pack_unchanged": true
+  },
+  {
+    "domain": "tax",
+    "development_before": {
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    "development_after": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "heldout_before": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "heldout_after": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "regression": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "claims": 4,
+    "documents": 2,
+    "status": "succeeded",
+    "nodes": 10,
+    "release": "not_published",
+    "active_pack_unchanged": true
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "id": "insurance",
+  "name": "Insurance",
+  "owner": "Claims operations",
+  "version": "1.0.0",
+  "taxonomy": [
+    "verified",
+    "unverified",
+    "missing"
+  ],
+  "ontology": [
+    "subject",
+    "evidence",
+    "finding",
+    "control",
+    "review"
+  ],
+  "workflow": "Claims evidence review",
+  "policy": {
+    "id": "insurance.demo.evidence",
+    "description": "Synthetic demonstration only: require an independently verified evidence record before recommending review completion. Not a regulatory rule.",
+    "required_type": "Coverage confirmation",
+    "required_field": "coverage_verified",
+    "finding": "Coverage evidence missing",
+    "action": "Refer coverage interpretation to claims specialist."
+  },
+  "fixture": {
+    "title": "Claims evidence review",
+    "evidence": [
+      {
+        "id": "E-001",
+        "type": "Claim intake",
+        "text": "Synthetic source record for Claims evidence review",
+        "attributes": {}
+      },
+      {
+        "id": "E-002",
+        "type": "Coverage confirmation",
+        "text": "Synthetic verification status: not verified",
+        "attributes": {
+          "coverage_verified": false
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"useful-agent-v23-presentation","version":"2.3.0","private":true,"scripts":{"build":"node build_v23.cjs"},"dependencies":{"pptxgenjs":"^4.0.1"}}

@@ -1,0 +1,1 @@
+PASS: synthetic learning and experience, draft selection, frozen verification, publish, bounded context, history audit, withdrawal, narrow viewport. Transport=bridge

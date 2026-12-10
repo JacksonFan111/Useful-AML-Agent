@@ -1,0 +1,46 @@
+{
+  "id": "reporting",
+  "name": "Regulatory Reporting",
+  "owner": "Regulatory operations",
+  "version": "1.0.0",
+  "taxonomy": [
+    "verified",
+    "unverified",
+    "missing"
+  ],
+  "ontology": [
+    "subject",
+    "evidence",
+    "finding",
+    "control",
+    "review"
+  ],
+  "workflow": "Reporting reconciliation",
+  "policy": {
+    "id": "reporting.demo.evidence",
+    "description": "Synthetic demonstration only: require an independently verified evidence record before recommending review completion. Not a regulatory rule.",
+    "required_type": "Reconciliation sign-off",
+    "required_field": "reconciliation_verified",
+    "finding": "Reconciliation sign-off missing",
+    "action": "Refer report reconciliation to reporting owner."
+  },
+  "fixture": {
+    "title": "Reporting reconciliation",
+    "evidence": [
+      {
+        "id": "E-001",
+        "type": "Report source extract",
+        "text": "Synthetic source record for Reporting reconciliation",
+        "attributes": {}
+      },
+      {
+        "id": "E-002",
+        "type": "Reconciliation sign-off",
+        "text": "Synthetic verification status: not verified",
+        "attributes": {
+          "reconciliation_verified": false
+        }
+      }
+    ]
+  }
+}

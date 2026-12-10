@@ -1,0 +1,21 @@
+{
+  "http": 200,
+  "mode": "replay",
+  "source_count": 2,
+  "pdf_bytes": 3726383,
+  "pdf_pages": 18,
+  "xlsx_bytes": 462226,
+  "xlsx_sheets": 19,
+  "xlsx_stored_cells": 6670,
+  "xlsx_indexed_nonempty_cells": 5887,
+  "xlsx_text_cells": 3062,
+  "xlsx_cached_cells": 2825,
+  "xlsx_formula_cells": 2755,
+  "planned_batches": 14,
+  "replayed_claims": 10,
+  "citations": 18,
+  "rejected": 0,
+  "publication": "not_published",
+  "elapsed_seconds": 1.969,
+  "note": "Historical assistant-generated proposals replayed; not new live model learning. Aggregate results only; source documents and claims excluded from distributable repository."
+}
